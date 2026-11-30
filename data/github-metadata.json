@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:39:47.926Z",
+  "generatedAt": "2026-11-30T11:53:51.039Z",
   "metadata": [
     {
       "owner": "Shpigford",
@@ -42,13 +42,13 @@
       "fullName": "cannoneyed/isometric-nyc",
       "htmlUrl": "https://github.com/cannoneyed/isometric-nyc",
       "description": "AI-generated isometric pixel art map of NYC",
-      "stars": 142,
+      "stars": 143,
       "forks": 22,
       "openIssues": 1,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-02-06T18:27:46Z",
-      "updatedAt": "2026-11-25T21:47:08Z",
+      "updatedAt": "2026-11-30T08:20:17Z",
       "archived": false,
       "homepage": "https://isometric.nyc"
     },
@@ -76,13 +76,13 @@
       "fullName": "indragiek/Context",
       "htmlUrl": "https://github.com/indragiek/Context",
       "description": "Native macOS client for Model Context Protocol (MCP)",
-      "stars": 806,
+      "stars": 807,
       "forks": 37,
       "openIssues": 12,
       "language": "Swift",
       "license": "MIT",
       "pushedAt": "2026-02-11T05:27:45Z",
-      "updatedAt": "2026-11-29T00:28:50Z",
+      "updatedAt": "2026-11-29T19:53:19Z",
       "archived": false,
       "homepage": null
     },
