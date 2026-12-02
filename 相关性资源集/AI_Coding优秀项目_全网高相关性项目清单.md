@@ -67,6 +67,11 @@
 | 41 | **7/10** | **Markdown Printer** | 浏览器扩展+开源 | https://github.com/levz0r/markdown-printer | awesome-vibecoded-apps 收录 | 网页转格式化 Markdown 的浏览器扩展 |
 | 42 | **7/10** | **DecayBlock** | 浏览器扩展 | https://chromewebstore.google.com/detail/decayblock/lpljcnalipecdlmafjahhdeghgdepdjg | awesome-vibecoded-apps 收录 | 控制网站访问的专注力扩展，轻量但刚需 |
 | 43 | **6.5/10** | **Aldi Prices** | Web App+开源 | https://github.com/jimlawruk/aldi-prices | awesome-vibecoded-apps 标注 all code by Copilot agent | Aldi 商品价格追踪，适合学习价格监控和历史数据展示 |
+| 44 | **8/10** | **Ant Games** | 网站 | https://antgames.ai/ | 创作者自述大量借助 AI（Claude 模型等）开发 | 免费原创网页游戏合集（中英文，免注册即玩，不靠花钱变强） |
+| 45 | **8/10** | **WARSHIP WORKSHOP** | 游戏 | https://antgames.ai/play/warship-workshop/ | itch.io 与 DEV.to 公开 AI 披露（Claude 等） | 免费 3D 太空战舰建造与自动对战游戏（289 种零件、30 种船体、1000 名次天梯） |
+| 46 | **8/10** | **BRIDGE STRESS TEST** | 游戏 | https://antgames.ai/play/bridge-stress-test/ | 创作者 DEV.to 公开说明大量借助 AI（Claude 等） | 免费网页物理造桥模拟游戏（木材/麻绳/铁/钢材、受力颜色与慢动作回放，共 60 关） |
+| 47 | **8/10** | **SCARECROW SMASHER** | 游戏 | https://antgames.ai/play/scarecrow-smasher/ | 创作者 DEV.to 公开说明大量借助 AI（Claude 等） | 免费竞技场动作游戏，只管移动，铁球拖链自动挥舞，26 张卡片、8 波敌人与稻草人王 |
+| 48 | **8/10** | **STAR AGAINST THE DARK** | 游戏 | https://antgames.ai/play/star-against-the-dark/ | 创作者 DEV.to 公开说明大量借助 AI（Claude 等） | 免费太空肉鸽割草游戏，环绕恒星的行星即武器，行星连珠发射光束（5 纪元与 5 首领） |
 
 ---
 
@@ -100,6 +105,11 @@
 | Pixel Pokemon | https://github.com/0xClouds/pixel_pokemon | https://github.com/0xClouds/pixel_pokemon | B | 像素风角色/地图/回合制雏形 |
 | Vibeware | https://vibeware.vercel.app | - | B | 微游戏合集的节奏设计 |
 | Cowboy Shooter | https://cowboy.raymelon.com | - | A | 资产、代码、玩法全链路 AI 生成案例 |
+| Ant Games | https://antgames.ai/ | - | A | 多款原创网页游戏聚合站、中英文双语与免注册体验 |
+| WARSHIP WORKSHOP | https://antgames.ai/play/warship-workshop/ | - | A | 3D 太空战舰拼装（289 零件/30 船体）+ 自动对战天梯 |
+| BRIDGE STRESS TEST | https://antgames.ai/play/bridge-stress-test/ | - | A | 网页物理造桥模拟、受力颜色可视化与慢动作断裂回放 |
+| SCARECROW SMASHER | https://antgames.ai/play/scarecrow-smasher/ | - | A | 只控移动的自动铁链铁球竞技场动作玩法与 26 张卡牌构筑 |
+| STAR AGAINST THE DARK | https://antgames.ai/play/star-against-the-dark/ | - | A | 轨道行星武器 + 行星连珠光束的太空肉鸽割草机制 |
 
 ### Web App / 网站 / SaaS MVP
 

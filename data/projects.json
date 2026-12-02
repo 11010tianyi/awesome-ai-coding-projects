@@ -428,5 +428,55 @@
     "confidence": "A",
     "aiCodingEvidence": "awesome-vibecoded-apps 标注 all code by Copilot agent",
     "learnFrom": "价格追踪、历史数据、轻量数据产品"
+  },
+  {
+    "name": "Ant Games",
+    "category": "Website",
+    "url": "https://antgames.ai/",
+    "github": "",
+    "score": 8,
+    "confidence": "A",
+    "aiCodingEvidence": "创作者自述：Ant Games 原创免费网页游戏站，游戏在团队指导下大量借助 AI（Claude 模型等）开发（含双语版本与公开开发说明）",
+    "learnFrom": "多款原创网页游戏聚合站、中英文双语分发、即开即玩无注册体验"
+  },
+  {
+    "name": "WARSHIP WORKSHOP",
+    "category": "Game",
+    "url": "https://antgames.ai/play/warship-workshop/",
+    "github": "",
+    "score": 8,
+    "confidence": "A",
+    "aiCodingEvidence": "创作者公开 AI 披露（itch.io 与 DEV.to）：代码与游戏文本大量由 AI 编程代理（Claude 模型等）协助完成",
+    "learnFrom": "3D 太空战舰拼装（289 种零件、30 种船体）+ 自动对战与 1000 名次天梯完整闭环"
+  },
+  {
+    "name": "BRIDGE STRESS TEST",
+    "category": "Game",
+    "url": "https://antgames.ai/play/bridge-stress-test/",
+    "github": "",
+    "score": 8,
+    "confidence": "A",
+    "aiCodingEvidence": "创作者自述（DEV.to 与站点说明）：在 Ant Games 团队指导下大量借助 AI（Claude 模型等）完成",
+    "learnFrom": "网页物理造桥模拟（木材/麻绳/铁/钢材、受力颜色可视化、慢动作断裂回放、60 关）"
+  },
+  {
+    "name": "SCARECROW SMASHER",
+    "category": "Game",
+    "url": "https://antgames.ai/play/scarecrow-smasher/",
+    "github": "",
+    "score": 8,
+    "confidence": "A",
+    "aiCodingEvidence": "创作者自述（DEV.to 与站点说明）：在 Ant Games 团队指导下大量借助 AI（Claude 模型等）完成",
+    "learnFrom": "极简操控竞技场动作玩法（仅控制移动，铁球拖链自动挥舞，26 张卡片与 8 波敌人）"
+  },
+  {
+    "name": "STAR AGAINST THE DARK",
+    "category": "Game",
+    "url": "https://antgames.ai/play/star-against-the-dark/",
+    "github": "",
+    "score": 8,
+    "confidence": "A",
+    "aiCodingEvidence": "创作者自述（DEV.to 与站点说明）：在 Ant Games 团队指导下大量借助 AI（Claude 模型等）完成",
+    "learnFrom": "太空肉鸽割草新机制：环绕恒星的行星即武器，行星连珠触发光束（5 纪元、5 首领）"
   }
 ]
