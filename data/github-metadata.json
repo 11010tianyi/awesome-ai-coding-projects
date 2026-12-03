@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:34:13.008Z",
+  "generatedAt": "2026-12-03T00:42:32.514Z",
   "metadata": [
     {
       "owner": "Shpigford",
@@ -25,13 +25,13 @@
       "fullName": "maciej-trebacz/tower-of-time-game",
       "htmlUrl": "https://github.com/maciej-trebacz/tower-of-time-game",
       "description": "Vibe coded Tower Defense type of game made for a game jam",
-      "stars": 383,
+      "stars": 384,
       "forks": 29,
       "openIssues": 1,
       "language": "TypeScript",
       "license": "MIT",
       "pushedAt": "2025-07-04T16:07:09Z",
-      "updatedAt": "2026-11-23T07:30:39Z",
+      "updatedAt": "2026-12-02T08:46:49Z",
       "archived": false,
       "homepage": null
     },
@@ -105,7 +105,7 @@
       "openIssues": 2,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-11-28T01:34:35Z",
+      "pushedAt": "2026-12-02T12:46:58Z",
       "updatedAt": "2026-11-16T16:27:43Z",
       "archived": false,
       "homepage": "https://lev.engineer"
