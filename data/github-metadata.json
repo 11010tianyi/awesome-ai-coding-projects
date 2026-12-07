@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:34:42.974Z",
+  "generatedAt": "2026-12-07T11:46:10.969Z",
   "metadata": [
     {
       "owner": "Shpigford",
@@ -8,13 +8,13 @@
       "fullName": "Shpigford/society-fail",
       "htmlUrl": "https://github.com/Shpigford/society-fail",
       "description": "Browser-based incremental post-apocalyptic clicker game",
-      "stars": 47,
+      "stars": 48,
       "forks": 7,
       "openIssues": 3,
       "language": "JavaScript",
       "license": "MIT",
       "pushedAt": "2025-09-29T14:40:46Z",
-      "updatedAt": "2026-11-22T14:30:25Z",
+      "updatedAt": "2026-12-06T13:30:34Z",
       "archived": false,
       "homepage": "https://society.fail"
     },
@@ -42,13 +42,13 @@
       "fullName": "cannoneyed/isometric-nyc",
       "htmlUrl": "https://github.com/cannoneyed/isometric-nyc",
       "description": "AI-generated isometric pixel art map of NYC",
-      "stars": 144,
+      "stars": 145,
       "forks": 22,
       "openIssues": 1,
       "language": "Python",
       "license": "MIT",
       "pushedAt": "2026-02-06T18:27:46Z",
-      "updatedAt": "2026-12-04T06:12:08Z",
+      "updatedAt": "2026-12-06T15:41:34Z",
       "archived": false,
       "homepage": "https://isometric.nyc"
     },
@@ -78,7 +78,7 @@
       "description": "Native macOS client for Model Context Protocol (MCP)",
       "stars": 807,
       "forks": 37,
-      "openIssues": 12,
+      "openIssues": 13,
       "language": "Swift",
       "license": "MIT",
       "pushedAt": "2026-02-11T05:27:45Z",
