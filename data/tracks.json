@@ -1,0 +1,34 @@
+{
+  "tracks": [
+    {
+      "id": "games",
+      "name": "做游戏",
+      "summary": "从开源增量游戏到多人模拟，看可玩性怎么被做完整。",
+      "projects": ["Society Fail", "Tower of Time", "Vibe Sail", "Oyster Arcade"]
+    },
+    {
+      "id": "small",
+      "name": "窄工具",
+      "summary": "切口很小、但有人真的会打开用的成品。",
+      "projects": ["How Many Layers", "Standup Buddy", "Lash Tracker", "My Baby Logger"]
+    },
+    {
+      "id": "generative",
+      "name": "生成式包装",
+      "summary": "把一次生成做成可以预览、保存或送人的产品。",
+      "projects": ["MenuGen", "JeniCards", "Timeless Memories", "Stories of Life"]
+    },
+    {
+      "id": "business",
+      "name": "业务闭环",
+      "summary": "不只演示模型，还把文件、地址或日程送到下一步。",
+      "projects": ["PrintPigeon", "CourtSync Calendar", "DummyForms"]
+    },
+    {
+      "id": "shipping",
+      "name": "上架形态",
+      "summary": "应用商店、扩展和桌面端，看成品怎么离开浏览器标签页。",
+      "projects": ["Poker Slam", "Crashy Zorg", "Markdown Printer", "TCKR"]
+    }
+  ]
+}

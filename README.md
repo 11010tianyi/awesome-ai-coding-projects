@@ -1,35 +1,42 @@
 # Awesome AI Coding Projects You Better Know
 
-> 收集并持续跟踪别人用 AI coding / vibe coding / agentic coding 做出来的优秀项目。重点不是工具大全，而是值得拆解、复刻、学习的成品项目：游戏、网站、App、浏览器扩展、个性化小工具和一些很特别的实验。
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-## 项目定位
+别人用 AI coding 做出来、值得拆开学习的成品：游戏、网站、App、扩展和很窄的个人工具。
 
-这个仓库参考了 `11010tianyi/awesome-bioinformatics_youbetterknow` 的「主题资料库」结构，也参考了本地 `awesome-ai-video-editing` 里的相关性资源集格式。
+**[网页目录（推荐）](https://11010tianyi.github.io/awesome-ai-coding-projects/)** 可以按类型、证据、工具、源码和外链状态筛选。Markdown 清单保留学习路线和归档总表。
 
-它解决三个问题：
+## Contents
 
-1. 找到已经有人做出来、可体验、可学习的 AI coding 成品。
-2. 区分「AI coding 做出来的项目」「AI 功能项目」「AI coding 工具/教程/清单」。
-3. 用机器可读数据和定时脚本持续追踪 GitHub 项目的 star、fork、更新时间。
+- [网页目录](#网页目录)
+- [这个清单收什么](#这个清单收什么)
+- [数据与追踪](#数据与追踪)
+- [相关清单](#相关清单)
 
-## 快速入口
+## 网页目录
+
+1.0 目录站把主榜放在第一屏：类型目录、学习路线、卡片和表格两种读法、按 Stars 或最近推送排序，以及「只看有源码」。
 
 - [在线网站](https://11010tianyi.github.io/awesome-ai-coding-projects/)
 - [AI Coding 优秀项目清单](./相关性资源集/AI_Coding优秀项目_全网高相关性项目清单.md)
 - [项目数据源](./data/projects.json)
-- [GitHub 元数据追踪脚本](./scripts/update-github-metadata.mjs)
-- [自动发现热门候选脚本](./scripts/discover-hot-projects.mjs)
-- [外链自动核对脚本](./scripts/check-links.mjs)
+- [学习路线](./data/tracks.json)
+
+## 这个清单收什么
+
+1. 找到已经有人做出来、可体验、可学习的 AI coding 成品。
+2. 区分「AI coding 做出来的项目」「AI 功能项目」「AI coding 工具/教程/清单」。
+3. 用机器可读数据持续追踪有仓库项目的 star、fork 和更新时间。
 
 ## 网页体验
 
 GitHub Pages 首页不是简单 Markdown 目录，而是一个可交互 dashboard：
 
-- **精选项目**：站内卡片浏览，不跳转到 raw Markdown。
-- **每日候选**：展示自动发现的新线索，人工复核后再晋升精选榜。
-- **趋势图表**：展示精选评分曲线、类型分布、GitHub star 对比和外链健康概览。
-- **说明与来源**：解释 `10/10` 相关性评分、`A/B/C` 证据等级和主要数据来源。
-- **外链状态**：自动标注 `可访问`、`维护中`、`疑似失效`、`脚本无法确认`，避免把失效链接伪装成可用项目。
+- **精选目录**：卡片或表格。表格列出来源、证据、工具、Stars、外链和一句为什么。
+- **学习路线**：做游戏、窄工具、生成式包装、业务闭环、上架形态。
+- **每日候选**：自动发现的新线索，复核后再晋升。
+- **图表**：类型、证据等级、外链健康、已追踪仓库的 Stars。
+- **外链状态**：`可访问`、`维护中`、`疑似失效`、`无法确认`。GitHub 仓库 404 记为失效。
 
 ## 收录标准
 
@@ -46,7 +53,7 @@ GitHub Pages 首页不是简单 Markdown 目录，而是一个可交互 dashboar
 - 只有一句宣传但无法访问的项目。
 - 无法判断是否和 AI coding 相关的普通 AI 应用。
 
-## 持续追踪
+## 数据与追踪
 
 本仓库使用 `data/projects.json` 作为精选主数据源，同时使用 `data/hot-candidates.json` 保存自动发现的新项目候选。
 
@@ -104,7 +111,7 @@ npm run daily
 | B | 被可信同类清单收录，项目可体验，但原始作者证据仍建议复核 |
 | C | 有较强线索或社区传播，但需要后续人工确认 |
 
-## 参考入口
+## 相关清单
 
 - https://github.com/11010tianyi/awesome-bioinformatics_youbetterknow
 - https://github.com/levz0r/awesome-vibecoded-apps
@@ -115,4 +122,4 @@ npm run daily
 
 ## 最后更新
 
-2026-11-22
+2026-12-09，目录站 1.0.0。
