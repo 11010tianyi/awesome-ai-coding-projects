@@ -1,6 +1,6 @@
 {
   "name": "awesome-ai-coding-projects",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Curated and trackable list of excellent AI coding / vibe coding projects.",
   "type": "module",
@@ -9,7 +9,7 @@
     "discover": "node scripts/discover-hot-projects.mjs",
     "links": "node scripts/check-links.mjs",
     "daily": "npm run discover && npm run update && npm run links",
-    "check": "node --check scripts/update-github-metadata.mjs && node --check scripts/discover-hot-projects.mjs && node --check scripts/check-links.mjs"
+    "check": "node --check scripts/update-github-metadata.mjs && node --check scripts/discover-hot-projects.mjs && node --check scripts/check-links.mjs && node --check scripts/catalog-model.mjs && node scripts/validate-catalog.mjs"
   },
   "license": "CC0-1.0"
 }

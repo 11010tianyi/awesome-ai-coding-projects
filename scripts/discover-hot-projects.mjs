@@ -164,7 +164,7 @@ function categoryFor(repo) {
   if (text.includes("desktop") || text.includes("macos") || text.includes("windows")) return "Desktop App";
   if (text.includes("mobile") || text.includes("ios") || text.includes("android") || text.includes("react native")) return "Mobile App";
   if (text.includes("cli")) return "CLI Tool";
-  return "Candidate";
+  return "Web App";
 }
 
 function discoveryScore(repo, queryHits) {

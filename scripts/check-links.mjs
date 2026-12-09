@@ -19,7 +19,7 @@ function githubRepoKey(url) {
 }
 
 function classify(result) {
-  if (result.source === "github-api") return "ok";
+  if (result.source === "github-api") return result.ok ? "ok" : "broken";
   if (result.status === 404 || result.status === 410) return "broken";
   if (result.status === 500 || result.status === 502 || result.status === 503) return "maintenance";
   if (result.ok) return "ok";

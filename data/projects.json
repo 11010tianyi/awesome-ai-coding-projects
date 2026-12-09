@@ -428,5 +428,25 @@
     "confidence": "A",
     "aiCodingEvidence": "awesome-vibecoded-apps 标注 all code by Copilot agent",
     "learnFrom": "价格追踪、历史数据、轻量数据产品"
+  },
+  {
+    "name": "Pixel Pokemon",
+    "category": "Game",
+    "url": "https://github.com/0xClouds/pixel_pokemon",
+    "github": "https://github.com/0xClouds/pixel_pokemon",
+    "score": 7.5,
+    "confidence": "A",
+    "aiCodingEvidence": "GitHub 仓库描述写明 a vibe coded pokemon game",
+    "learnFrom": "像素风角色、地图和回合制雏形"
+  },
+  {
+    "name": "Vibeware",
+    "category": "Game",
+    "url": "https://vibeware.vercel.app",
+    "github": "",
+    "score": 7.5,
+    "confidence": "B",
+    "aiCodingEvidence": "清单分项收录的微游戏合集",
+    "learnFrom": "微游戏合集的节奏设计"
   }
 ]

@@ -58,15 +58,17 @@
 | 32 | **7.5/10** | **How Many Layers** | Web App | https://howmanylayersidag.se | awesome-vibecoded-apps 收录 | 用“今天穿几层”重写天气 App，非常适合学习需求翻译 |
 | 33 | **7.5/10** | **Davit** | macOS App | https://davit.app | awesome-vibecoded-apps 标注 mostly vibe-coded | 原生 macOS 容器管理 UI，系统工具类桌面 App |
 | 34 | **7.5/10** | **Spikelog** | Web App | https://spikelog.com | awesome-vibecoded-apps 标注用 Cursor 一天建成 | 脚本与 cron 指标图表，一天做完的极简监控 MVP |
-| 35 | **7/10** | **ASCIIKeyboard** | macOS App+开源 | https://github.com/levz0r/ASCIIKeyboard | awesome-vibecoded-apps 收录 | 菜单栏 ASCII 艺术输入工具，轻桌面 App 示例 |
-| 36 | **7/10** | **Context** | macOS App+开源 | https://github.com/indragiek/Context | awesome-vibecoded-apps 标注 Claude Code 构建 | MCP Server 测试调试客户端，偏开发者工具但成品完整 |
-| 37 | **7/10** | **Poker Slam** | iOS 游戏 | https://apps.apple.com/app/poker-slam/id6746056702 | awesome-vibecoded-apps 标注 Cursor fully vibe-coded | 5x5 扑克手牌策略游戏，移动端小玩法完整 |
-| 38 | **7/10** | **Crashy Zorg** | Android 游戏 | https://play.google.com/store/apps/details?id=com.blobware.crashyzorg | awesome-vibecoded-apps 标注 fully AI-coded | Android 街机太空游戏，适合观察 AI coding 进入应用商店的完成度 |
-| 39 | **7/10** | **RallyMesh** | Android App | https://play.google.com/store/apps/details?id=com.blazingbanana.rallymesh | awesome-vibecoded-apps 收录 | 蓝牙 Mesh 离线通信，特殊场景 App |
-| 40 | **7/10** | **TCKR** | Windows App+开源 | https://github.com/krypdoh/TCKR | awesome-vibecoded-apps 标注 built with Claude | Windows 股票行情小工具，桌面端系统托盘/窗口体验可参考 |
-| 41 | **7/10** | **Markdown Printer** | 浏览器扩展+开源 | https://github.com/levz0r/markdown-printer | awesome-vibecoded-apps 收录 | 网页转格式化 Markdown 的浏览器扩展 |
-| 42 | **7/10** | **DecayBlock** | 浏览器扩展 | https://chromewebstore.google.com/detail/decayblock/lpljcnalipecdlmafjahhdeghgdepdjg | awesome-vibecoded-apps 收录 | 控制网站访问的专注力扩展，轻量但刚需 |
-| 43 | **6.5/10** | **Aldi Prices** | Web App+开源 | https://github.com/jimlawruk/aldi-prices | awesome-vibecoded-apps 标注 all code by Copilot agent | Aldi 商品价格追踪，适合学习价格监控和历史数据展示 |
+| 35 | **7.5/10** | **Pixel Pokemon** | 游戏+开源 | https://github.com/0xClouds/pixel_pokemon | GitHub 仓库描述写明 a vibe coded pokemon game | 像素风角色、地图和回合制雏形 |
+| 36 | **7.5/10** | **Vibeware** | 游戏 | https://vibeware.vercel.app | 清单分项收录的微游戏合集 | 微游戏合集的节奏设计 |
+| 37 | **7/10** | **ASCIIKeyboard** | macOS App+开源 | https://github.com/levz0r/ASCIIKeyboard | awesome-vibecoded-apps 收录 | 菜单栏 ASCII 艺术输入工具，轻桌面 App 示例 |
+| 38 | **7/10** | **Context** | macOS App+开源 | https://github.com/indragiek/Context | awesome-vibecoded-apps 标注 Claude Code 构建 | MCP Server 测试调试客户端，偏开发者工具但成品完整 |
+| 39 | **7/10** | **Poker Slam** | iOS 游戏 | https://apps.apple.com/app/poker-slam/id6746056702 | awesome-vibecoded-apps 标注 Cursor fully vibe-coded | 5x5 扑克手牌策略游戏，移动端小玩法完整 |
+| 40 | **7/10** | **Crashy Zorg** | Android 游戏 | https://play.google.com/store/apps/details?id=com.blobware.crashyzorg | awesome-vibecoded-apps 标注 fully AI-coded | Android 街机太空游戏，适合观察 AI coding 进入应用商店的完成度 |
+| 41 | **7/10** | **RallyMesh** | Android App | https://play.google.com/store/apps/details?id=com.blazingbanana.rallymesh | awesome-vibecoded-apps 收录 | 蓝牙 Mesh 离线通信，特殊场景 App |
+| 42 | **7/10** | **TCKR** | Windows App+开源 | https://github.com/krypdoh/TCKR | awesome-vibecoded-apps 标注 built with Claude | Windows 股票行情小工具，桌面端系统托盘/窗口体验可参考 |
+| 43 | **7/10** | **Markdown Printer** | 浏览器扩展+开源 | https://github.com/levz0r/markdown-printer | awesome-vibecoded-apps 收录 | 网页转格式化 Markdown 的浏览器扩展 |
+| 44 | **7/10** | **DecayBlock** | 浏览器扩展 | https://chromewebstore.google.com/detail/decayblock/lpljcnalipecdlmafjahhdeghgdepdjg | awesome-vibecoded-apps 收录 | 控制网站访问的专注力扩展，轻量但刚需 |
+| 45 | **6.5/10** | **Aldi Prices** | Web App+开源 | https://github.com/jimlawruk/aldi-prices | awesome-vibecoded-apps 标注 all code by Copilot agent | Aldi 商品价格追踪，适合学习价格监控和历史数据展示 |
 
 ---
 
@@ -97,7 +99,7 @@
 | Oyster Arcade | https://arcade.oyster.to/ | - | A | 统一复古视觉下的多游戏合集 |
 | The Great Taxi Assignment | https://great-taxi-assignment.netlify.app | - | B | Jam 作品完成度、3D 驾驶手感 |
 | Vector Tango | https://www.vector-tango.com | - | B | 策略、空管、空战混合玩法 |
-| Pixel Pokemon | https://github.com/0xClouds/pixel_pokemon | https://github.com/0xClouds/pixel_pokemon | B | 像素风角色/地图/回合制雏形 |
+| Pixel Pokemon | https://github.com/0xClouds/pixel_pokemon | https://github.com/0xClouds/pixel_pokemon | A | 仓库描述写明 vibe coded，像素角色、地图和回合制雏形 |
 | Vibeware | https://vibeware.vercel.app | - | B | 微游戏合集的节奏设计 |
 | Cowboy Shooter | https://cowboy.raymelon.com | - | A | 资产、代码、玩法全链路 AI 生成案例 |
 
@@ -194,4 +196,4 @@
 ---
 
 *整理说明：基于公开网络检索、GitHub API、同类 awesome 清单与项目页面整理；部分条目的 AI coding 证据来自二级清单，后续应逐步补充原始作者证据。*  
-*最后更新：2026 年 11 月 22 日*
+*最后更新：2026 年 12 月 9 日*
