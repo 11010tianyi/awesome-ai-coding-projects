@@ -28,7 +28,11 @@
 }
 ```
 
-然后同步更新 `相关性资源集/AI_Coding优秀项目_全网高相关性项目清单.md`。
+然后把同一条写入 `相关性资源集/AI_Coding优秀项目_全网高相关性项目清单.md` 的相关性排序总表。`npm run check` 会核对此处项目名和总表是否一致。
+
+工具标签不用单独填写，页面会从 `aiCodingEvidence` 识别 Claude Code、Cursor、Lovable、Bolt、Replit、Codex、Copilot。学习路线写在 `data/tracks.json`，项目名必须已经在主榜里。
+
+类型使用这些英文 id：`Game`、`Web App`、`Website`、`Desktop App`、`Mobile Game`、`Mobile App`、`Browser Extension`、`CLI Tool`。页面会显示中文。
 
 ## 证据等级
 

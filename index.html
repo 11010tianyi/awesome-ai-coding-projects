@@ -4,760 +4,367 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Awesome AI Coding Projects</title>
-    <meta name="description" content="收集、核对并持续跟踪别人用 AI coding / vibe coding 做出的优秀项目。">
+    <meta name="description" content="别人用 AI coding 做出来、值得拆开学习的游戏、网站、App 和扩展。">
     <style>
       :root {
         color-scheme: light;
-        --bg: #f4f6f8;
+        --bg: #f3f6f4;
         --surface: #ffffff;
-        --surface-soft: #f9fbfc;
-        --text: #17202a;
-        --muted: #627083;
-        --line: #d9e0e7;
+        --ink: #142029;
+        --muted: #5d6b78;
+        --line: #d7e0da;
         --accent: #0e7c66;
-        --accent-dark: #095f4e;
+        --accent-dark: #0a5c4c;
+        --ink-2: #102029;
         --warm: #b64b35;
-        --gold: #b98512;
-        --blue: #2f6fae;
-        --shadow: 0 16px 36px rgba(23, 32, 42, 0.08);
+        --gold: #8d6a12;
+        --blue: #2a6499;
+        --shadow: 0 14px 32px rgba(16, 32, 41, 0.07);
       }
 
-      * {
-        box-sizing: border-box;
-      }
-
-      html {
-        scroll-behavior: smooth;
-      }
-
+      * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
+      html { scroll-behavior: smooth; }
       body {
         margin: 0;
-        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-family: "PingFang SC", "Noto Sans SC", ui-sans-serif, system-ui, sans-serif;
         background: var(--bg);
-        color: var(--text);
-        line-height: 1.55;
+        color: var(--ink);
+        line-height: 1.5;
       }
-
-      a {
-        color: inherit;
-      }
-
-      .wrap {
-        width: min(1240px, calc(100% - 32px));
-        margin: 0 auto;
-      }
-
-      header {
-        background: #111c27;
-        color: #fff;
-      }
+      a { color: inherit; }
+      button, input, select { font: inherit; }
+      button { cursor: pointer; }
+      :focus-visible { outline: 3px solid #8fd1c2; outline-offset: 2px; }
 
       .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
         display: flex;
         align-items: center;
         justify-content: space-between;
         gap: 16px;
         min-height: 64px;
+        padding: 0 22px;
+        background: var(--ink-2);
+        color: #fff;
       }
-
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        font-weight: 720;
-      }
-
+      .brand { display: flex; align-items: center; gap: 10px; font-weight: 720; }
       .brand-mark {
         width: 32px;
         height: 32px;
         display: grid;
         place-items: center;
-        border: 1px solid rgba(255, 255, 255, 0.22);
-        border-radius: 6px;
-        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255,255,255,.22);
+        border-radius: 8px;
+        background: rgba(255,255,255,.08);
       }
-
-      nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 6px;
-      }
-
-      nav button,
-      .ghost-link,
-      .primary-link {
+      .top-links { display: flex; gap: 8px; }
+      .top-links a {
         min-height: 36px;
-        border: 1px solid rgba(255, 255, 255, 0.18);
-        border-radius: 6px;
-        padding: 0 12px;
-        color: #eef5f2;
-        background: rgba(255, 255, 255, 0.06);
-        font: inherit;
-        text-decoration: none;
-        cursor: pointer;
-      }
-
-      nav button.active {
-        color: #fff;
-        background: var(--accent);
-        border-color: var(--accent);
-      }
-
-      .hero {
-        display: grid;
-        grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
-        gap: 36px;
-        align-items: end;
-        padding: 56px 0 72px;
-      }
-
-      .hero h1 {
-        max-width: 820px;
-        margin: 0;
-        font-size: 4.45rem;
-        line-height: 1.04;
-        letter-spacing: 0;
-      }
-
-      .hero p {
-        max-width: 760px;
-        margin: 22px 0 0;
-        color: #d5dee7;
-        font-size: 1.06rem;
-      }
-
-      .hero-actions {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        margin-top: 28px;
-      }
-
-      .primary-link,
-      .ghost-link {
         display: inline-flex;
         align-items: center;
-        justify-content: center;
-        min-height: 42px;
-      }
-
-      .primary-link {
-        background: var(--accent);
-        border-color: var(--accent);
-        color: #fff;
-      }
-
-      .hero-panel {
-        border: 1px solid rgba(255, 255, 255, 0.18);
+        padding: 0 12px;
         border-radius: 8px;
-        padding: 18px;
-        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255,255,255,.18);
+        text-decoration: none;
+        color: #eef6f3;
       }
+      .top-links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-      .hero-panel h2 {
-        margin: 0 0 10px;
-        font-size: 1rem;
+      .wrap { width: min(1240px, calc(100% - 28px)); margin: 0 auto; }
+      .intro { padding: 28px 0 8px; }
+      .intro h1 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.6rem); letter-spacing: 0; line-height: 1.15; }
+      .intro p { max-width: 760px; margin: 10px 0 0; color: var(--muted); }
+      .stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .stat {
+        min-width: 108px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--surface);
       }
+      .stat strong { display: block; font-size: 1.25rem; }
+      .stat span { color: var(--muted); font-size: .86rem; }
 
-      .hero-panel ul {
-        margin: 0;
-        padding-left: 20px;
-        color: #d5dee7;
-      }
-
-      main {
-        padding: 0 0 56px;
-      }
-
-      .stats {
+      .layout {
         display: grid;
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-        gap: 12px;
-        margin-top: -42px;
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 22px;
+        align-items: start;
+        padding: 18px 0 48px;
       }
+      .side { position: sticky; top: 82px; display: grid; gap: 16px; }
+      .side h2 { margin: 0 0 8px; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+      .side-list { display: grid; gap: 6px; }
+      .side button, .chip {
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 999px;
+        min-height: 34px;
+        padding: 0 12px;
+        text-align: left;
+      }
+      .side button { display: flex; justify-content: space-between; gap: 8px; width: 100%; }
+      .side button.active, .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .count { color: inherit; opacity: .75; }
 
-      .stat,
-      .panel,
-      .card,
-      .chart-card,
-      .table-wrap {
+      .toolbar, .panel, .card, .table-wrap, .chart-card, .spotlight article {
         background: var(--surface);
         border: 1px solid var(--line);
-        border-radius: 8px;
-        box-shadow: var(--shadow);
+        border-radius: 16px;
       }
-
-      .stat {
-        min-height: 112px;
-        padding: 16px;
-      }
-
-      .stat strong {
-        display: block;
-        font-size: 1.8rem;
-        line-height: 1;
-      }
-
-      .stat span {
-        display: block;
-        margin-top: 8px;
-        color: var(--muted);
-        font-size: 0.9rem;
-      }
-
       .toolbar {
-        position: sticky;
-        top: 0;
-        z-index: 5;
         display: grid;
-        grid-template-columns: minmax(240px, 1fr) 180px 180px auto;
-        gap: 10px;
-        margin: 22px 0;
-        padding: 10px;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        background: rgba(244, 246, 248, 0.92);
-        backdrop-filter: blur(10px);
+        grid-template-columns: minmax(180px, 1.4fr) repeat(4, minmax(120px, .7fr));
+        gap: 8px;
+        padding: 12px;
       }
-
-      input,
-      select {
+      .toolbar input, .toolbar select {
         width: 100%;
         min-height: 40px;
         border: 1px solid var(--line);
-        border-radius: 6px;
-        padding: 0 12px;
-        color: var(--text);
-        background: #fff;
-        font: inherit;
-      }
-
-      .segmented {
-        display: inline-flex;
-        gap: 4px;
-        border: 1px solid var(--line);
-        border-radius: 6px;
-        padding: 4px;
-        background: #fff;
-      }
-
-      .segmented button {
-        min-height: 30px;
-        border: 0;
-        border-radius: 4px;
+        border-radius: 10px;
         padding: 0 10px;
-        background: transparent;
-        color: var(--muted);
-        font: inherit;
-        cursor: pointer;
+        background: #fff;
+        color: var(--ink);
       }
+      .toolbar-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+      .chip { border-radius: 10px; }
+      .result-line { margin: 12px 2px; color: var(--muted); }
 
-      .segmented button.active {
-        color: #fff;
-        background: var(--accent);
-      }
+      .spotlight { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+      .spotlight article { padding: 16px; box-shadow: var(--shadow); }
+      .spotlight article:first-child { background: var(--ink-2); color: #fff; }
+      .spotlight article:first-child .subtle { color: #c9d5de; }
+      .kicker { margin: 0 0 6px; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--gold); }
+      .spotlight h2, .card h2, .panel h2, .chart-card h2 { margin: 0; font-size: 1.05rem; }
+      .spotlight a, .card h2 a { text-decoration: none; }
+      .spotlight a:hover, .card h2 a:hover { text-decoration: underline; }
 
-      .charts {
-        display: grid;
-        grid-template-columns: 1.1fr 0.9fr;
-        gap: 14px;
-        margin-bottom: 18px;
-      }
-
-      .chart-card {
-        min-height: 278px;
-        padding: 18px;
-      }
-
-      .chart-card h2,
-      .panel h2 {
-        margin: 0 0 6px;
-        font-size: 1.08rem;
-      }
-
-      .subtle {
-        color: var(--muted);
-        font-size: 0.92rem;
-      }
-
-      svg {
-        width: 100%;
-        height: auto;
-        overflow: visible;
-      }
-
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 14px;
-      }
-
-      .card {
-        min-height: 292px;
-        display: flex;
-        flex-direction: column;
-        padding: 18px;
-      }
-
-      .card-header {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 12px;
-      }
-
-      .card h2 {
-        margin: 0;
-        font-size: 1.08rem;
-        line-height: 1.28;
-      }
-
-      .card h2 a {
-        text-decoration: none;
-      }
-
-      .card h2 a:hover {
-        color: var(--accent-dark);
-        text-decoration: underline;
-      }
-
-      .score-badge {
-        flex: 0 0 auto;
-        min-width: 56px;
-        border-radius: 6px;
-        padding: 5px 8px;
-        color: #fff;
-        background: var(--accent);
-        text-align: center;
-        font-weight: 720;
-        font-size: 0.86rem;
-      }
-
-      .score-badge.candidate {
-        background: var(--blue);
-      }
-
-      .meta,
-      .status-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 7px;
-        margin: 12px 0;
-      }
-
-      .pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        min-height: 24px;
-        border: 1px solid var(--line);
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+      .card { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+      .card.picked { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(14, 124, 102, .18); }
+      .card-header, .meta, .links { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+      .card-header { justify-content: space-between; }
+      .score {
         border-radius: 999px;
         padding: 2px 8px;
-        color: var(--muted);
-        background: var(--surface-soft);
-        font-size: 0.82rem;
+        background: #e7f6f1;
+        color: var(--accent-dark);
+        font-weight: 720;
+        white-space: nowrap;
       }
-
-      .pill.ok {
-        color: #0b684f;
-        border-color: #b9dfd1;
-        background: #edf8f4;
-      }
-
-      .pill.broken {
-        color: #9c2f20;
-        border-color: #efc3bb;
-        background: #fff1ee;
-      }
-
-      .pill.maintenance {
-        color: #8a5c0b;
-        border-color: #ecd59c;
-        background: #fff8df;
-      }
-
-      .pill.unknown {
-        color: #5f6673;
-        border-color: #d5dbe3;
-      }
-
-      .desc {
-        margin: 0 0 14px;
-        color: var(--muted);
-        font-size: 0.94rem;
-      }
-
-      .evidence {
-        margin: 0 0 14px;
-        padding: 10px;
-        border: 1px solid var(--line);
-        border-radius: 6px;
-        background: var(--surface-soft);
-        color: #475467;
-        font-size: 0.88rem;
-      }
-
-      .links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        margin-top: auto;
-      }
-
-      .links a,
-      .links button,
-      .table-link {
+      .pill { border-radius: 999px; padding: 2px 8px; background: #eef2f4; color: #31404c; font-size: .82rem; }
+      .pill.ok { background: #e5f6ef; color: var(--accent-dark); }
+      .pill.broken, .pill.maintenance { background: #fdecea; color: var(--warm); }
+      .pill.unknown { background: #f4f1e6; color: var(--gold); }
+      .desc { margin: 0; }
+      .evidence, .subtle { margin: 0; color: var(--muted); font-size: .92rem; }
+      .links { margin-top: auto; }
+      .links a, .links button {
         min-height: 34px;
         display: inline-flex;
         align-items: center;
-        justify-content: center;
+        padding: 0 10px;
+        border-radius: 9px;
         border: 1px solid var(--line);
-        border-radius: 6px;
-        padding: 6px 10px;
-        color: var(--text);
         background: #fff;
         text-decoration: none;
-        font: inherit;
-        font-size: 0.9rem;
-        cursor: pointer;
       }
+      .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .links a.warning { background: #fff6f4; border-color: #f0c7bf; color: var(--warm); }
 
-      .links a.primary {
-        color: #fff;
-        background: var(--accent);
-        border-color: var(--accent);
-      }
+      .table-wrap { overflow: auto; }
+      table { width: 100%; border-collapse: collapse; min-width: 760px; }
+      th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+      th, td:not(:last-child) { white-space: nowrap; }
+      th { font-size: .82rem; color: var(--muted); background: #f8fbf9; position: sticky; top: 0; }
+      .empty { padding: 28px; border: 1px dashed var(--line); border-radius: 16px; color: var(--muted); background: var(--surface); }
 
-      .links a.warning {
-        color: #fff;
-        background: var(--warm);
-        border-color: var(--warm);
-      }
-
-      .panel {
-        margin: 18px 0;
-        padding: 18px;
-      }
-
-      .legend-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-        margin-top: 12px;
-      }
-
-      .legend-item {
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        padding: 12px;
-        background: var(--surface-soft);
-      }
-
-      .legend-item strong {
-        display: block;
-        margin-bottom: 4px;
-      }
-
-      .table-wrap {
-        overflow: auto;
-        margin-top: 16px;
-      }
-
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        min-width: 780px;
-      }
-
-      th,
-      td {
-        border-bottom: 1px solid var(--line);
-        padding: 10px 12px;
-        text-align: left;
-        vertical-align: top;
-        font-size: 0.92rem;
-      }
-
-      th {
-        position: sticky;
-        top: 0;
-        z-index: 1;
-        background: #eef3f6;
-        color: #344054;
-      }
-
-      .empty {
-        padding: 28px;
-        text-align: center;
-        color: var(--muted);
-      }
-
-      .view {
-        display: none;
-      }
-
-      .view.active {
-        display: block;
-      }
-
-      footer {
-        border-top: 1px solid var(--line);
-        padding: 26px 0;
-        color: var(--muted);
-      }
+      .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .chart-card { padding: 16px; }
+      .bar { display: grid; grid-template-columns: 108px 1fr 42px; gap: 8px; align-items: center; margin: 8px 0; }
+      .bar i { display: block; height: 10px; border-radius: 999px; background: #e7eeea; overflow: hidden; }
+      .bar b { display: block; height: 100%; background: var(--accent); }
+      .panel { padding: 16px; margin-bottom: 12px; }
+      .legend-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      footer { padding: 8px 0 28px; color: var(--muted); }
 
       @media (max-width: 980px) {
-        .hero h1 {
-          font-size: 3.4rem;
-        }
-
-        .hero,
-        .charts {
-          grid-template-columns: 1fr;
-        }
-
-        .stats {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
-        .toolbar {
-          grid-template-columns: 1fr 1fr;
-        }
-
-        .grid,
-        .legend-grid {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
+        .toolbar, .spotlight, .charts, .legend-grid { grid-template-columns: 1fr; }
       }
-
-      @media (max-width: 640px) {
-        .topbar {
-          align-items: flex-start;
-          flex-direction: column;
-          padding: 12px 0;
-        }
-
-        nav {
-          justify-content: flex-start;
-        }
-
-        .hero {
-          padding-top: 34px;
-        }
-
-        .hero h1 {
-          font-size: 2.55rem;
-        }
-
-        .stats,
-        .toolbar,
-        .grid,
-        .legend-grid {
-          grid-template-columns: 1fr;
-        }
+      @media (max-width: 800px) {
+        .layout { grid-template-columns: 1fr; }
+        .side { position: static; }
+        .side-list { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+        .side button { width: auto; white-space: nowrap; }
+        .topbar { padding: 10px 12px; }
+        .brand { min-width: 0; }
+        .brand span:last-child { font-size: .92rem; white-space: nowrap; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
       }
     </style>
   </head>
   <body>
-    <header>
-      <div class="wrap topbar">
-        <div class="brand"><span class="brand-mark">AI</span><span>AI Coding Projects</span></div>
-        <nav aria-label="主导航">
-          <button class="active" type="button" data-view-button="featured">精选项目</button>
-          <button type="button" data-view-button="candidates">每日候选</button>
-          <button type="button" data-view-button="charts">趋势图表</button>
-          <button type="button" data-view-button="resources">说明与来源</button>
-          <a class="ghost-link" href="https://github.com/11010tianyi/awesome-ai-coding-projects" target="_blank" rel="noreferrer">GitHub</a>
-        </nav>
-      </div>
-
-      <section class="wrap hero">
-        <div>
-          <h1>AI Coding 优秀项目观察站</h1>
-          <p>这是一个可核对、可筛选、可追踪的项目观察站。正式榜只放相对完整、值得拆解的项目；每日候选用于捕捉新出现的热门线索，人工复核后再晋升。</p>
-          <div class="hero-actions">
-            <a class="primary-link" href="#projects">浏览精选</a>
-            <a class="ghost-link" href="#candidates" data-jump-view="candidates">查看候选</a>
-            <a class="ghost-link" href="./data/projects.json" target="_blank" rel="noreferrer">数据源</a>
-          </div>
-        </div>
-        <aside class="hero-panel">
-          <h2>这次优化解决什么</h2>
-          <ul>
-            <li>不再把「精选清单 / 每日候选」直接丢到 Markdown。</li>
-            <li>补充评分、证据等级、外链状态的解释。</li>
-            <li>增加评分曲线、分类分布、GitHub star 图和链接健康概览。</li>
-            <li>项目标题、体验入口、源码入口都可点击。</li>
-          </ul>
-        </aside>
-      </section>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">AI</span><span>AI Coding Projects</span></div>
+      <nav class="top-links" aria-label="站外">
+        <a class="primary" href="https://github.com/sindresorhus/awesome" target="_blank" rel="noreferrer">Awesome</a>
+        <a href="https://github.com/11010tianyi/awesome-ai-coding-projects" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
     </header>
 
-    <main class="wrap">
-      <section class="stats" aria-label="统计">
+    <div class="wrap intro">
+      <h1>别人用 AI coding 做出来的成品</h1>
+      <p>只收值得拆开看的游戏、网站、App 和扩展。每条都写清为什么在榜上，并标出证据等级、所用工具和外链是否还能打开。</p>
+      <div class="stats" aria-label="统计">
         <div class="stat"><strong id="stat-projects">0</strong><span>精选项目</span></div>
+        <div class="stat"><strong id="stat-source">0</strong><span>有源码</span></div>
         <div class="stat"><strong id="stat-candidates">0</strong><span>每日候选</span></div>
         <div class="stat"><strong id="stat-ok">0</strong><span>外链可访问</span></div>
-        <div class="stat"><strong id="stat-risk">0</strong><span>需复核外链</span></div>
         <div class="stat"><strong id="stat-updated">-</strong><span>最近数据更新</span></div>
-      </section>
+      </div>
+    </div>
 
-      <section class="toolbar" aria-label="筛选工具">
-        <input id="search" type="search" placeholder="搜索项目、分类、学习点、证据">
-        <select id="category">
-          <option value="">全部类型</option>
-        </select>
-        <select id="link-state">
-          <option value="">全部外链状态</option>
-          <option value="ok">可访问</option>
-          <option value="maintenance">维护中</option>
-          <option value="broken">疑似失效</option>
-          <option value="unknown">脚本无法确认</option>
-        </select>
-        <div class="segmented" aria-label="视图切换">
-          <button class="active" type="button" data-view-button="featured">精选</button>
-          <button type="button" data-view-button="candidates">候选</button>
-        </div>
-      </section>
-
-      <section id="featured" class="view active" data-view="featured">
-        <div class="panel">
-          <h2>精选主榜</h2>
-          <p class="subtle">评分是「适合本仓库主题的推荐度」，不是绝对产品质量；证据等级说明 AI coding 证据的可靠程度。外链状态来自自动检查，遇到商店页、防爬或地区跳转时会标为「脚本无法确认」。</p>
-        </div>
-        <div id="featured-grid" class="grid"></div>
-      </section>
-
-      <section id="candidates" class="view" data-view="candidates">
-        <div class="panel">
-          <h2>每日自动发现候选</h2>
-          <p class="subtle">候选池来自 GitHub Search 自动发现。这里的项目还没有全部人工复核，适合先扫线索；确认可体验且证据可靠后，再晋升到精选主榜。</p>
-        </div>
-        <div id="candidate-grid" class="grid"></div>
-      </section>
-
-      <section id="charts" class="view" data-view="charts">
-        <div class="charts">
-          <article class="chart-card">
-            <h2>精选评分曲线</h2>
-            <p class="subtle">按当前主榜顺序绘制，越靠左越推荐。</p>
-            <div id="score-chart"></div>
-          </article>
-          <article class="chart-card">
-            <h2>类型分布</h2>
-            <p class="subtle">用于观察当前榜单是否过度偏向某一类项目。</p>
-            <div id="category-chart"></div>
-          </article>
-          <article class="chart-card">
-            <h2>GitHub Star 对比</h2>
-            <p class="subtle">仅统计有 GitHub 仓库且已被追踪的精选项目。</p>
-            <div id="star-chart"></div>
-          </article>
-          <article class="chart-card">
-            <h2>外链健康概览</h2>
-            <p class="subtle">自动检查用于提示风险，不替代人工体验。</p>
-            <div id="link-chart"></div>
-          </article>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>项目</th>
-                <th>Stars</th>
-                <th>Forks</th>
-                <th>语言</th>
-                <th>License</th>
-                <th>最近 Push</th>
-              </tr>
-            </thead>
-            <tbody id="metadata-table"></tbody>
-          </table>
-        </div>
-      </section>
-
-      <section id="resources" class="view" data-view="resources">
-        <div class="panel">
-          <h2>评分和证据说明</h2>
-          <div class="legend-grid">
-            <div class="legend-item">
-              <strong>相关性 10/10</strong>
-              <span class="subtle">高度符合「AI coding 成品项目观摩」主题，且可体验或有源码，适合优先拆解学习。</span>
-            </div>
-            <div class="legend-item">
-              <strong>证据 A</strong>
-              <span class="subtle">作者、README、应用商店或项目页明确说使用 Claude Code、Cursor、Lovable 等 AI coding 工作流。</span>
-            </div>
-            <div class="legend-item">
-              <strong>证据 B / C</strong>
-              <span class="subtle">B 表示来自可信同类清单但仍需补原始证据；C 表示自动候选或社区线索，必须人工复核。</span>
-            </div>
+    <div class="wrap layout">
+      <aside class="side">
+        <section>
+          <h2>浏览</h2>
+          <div class="side-list" id="view-nav">
+            <button type="button" class="active" data-view-button="featured">精选</button>
+            <button type="button" data-view-button="candidates">候选</button>
+            <button type="button" data-view-button="charts">图表</button>
+            <button type="button" data-view-button="resources">怎么读</button>
           </div>
-        </div>
+        </section>
+        <section>
+          <h2>类型</h2>
+          <div class="side-list" id="category-nav"></div>
+        </section>
+        <section>
+          <h2>学习路线</h2>
+          <div class="side-list" id="track-nav"></div>
+        </section>
+      </aside>
 
-        <div class="panel">
-          <h2>主要来源</h2>
-          <div class="table-wrap">
+      <main>
+        <section class="toolbar" id="toolbar" aria-label="筛选">
+          <input id="search" type="search" placeholder="搜索项目、工具、学习点" aria-label="搜索">
+          <select id="sort" aria-label="排序">
+            <option value="score">按相关性</option>
+            <option value="name">按名称</option>
+            <option value="stars">按 Stars</option>
+            <option value="updated">按最近推送</option>
+          </select>
+          <select id="confidence" aria-label="证据等级">
+            <option value="">全部证据</option>
+            <option value="A">证据 A</option>
+            <option value="B">证据 B</option>
+            <option value="C">证据 C</option>
+          </select>
+          <select id="link-state" aria-label="外链状态">
+            <option value="">全部外链</option>
+            <option value="ok">可访问</option>
+            <option value="maintenance">维护中</option>
+            <option value="broken">疑似失效</option>
+            <option value="unknown">无法确认</option>
+          </select>
+          <select id="tool" aria-label="工具"></select>
+        </section>
+        <div class="toolbar-actions">
+          <button class="chip" type="button" id="source-only">只看有源码</button>
+          <button class="chip" type="button" id="mode-cards">卡片</button>
+          <button class="chip" type="button" id="mode-table">目录</button>
+          <button class="chip" type="button" id="random">随便看看</button>
+          <button class="chip" type="button" id="clear" hidden>清空筛选</button>
+        </div>
+        <p class="result-line" id="result-line"></p>
+        <div id="spotlight" class="spotlight" hidden></div>
+
+        <section id="featured" class="view active" data-view="featured">
+          <div id="featured-grid"></div>
+        </section>
+        <section id="candidates" class="view" data-view="candidates" hidden>
+          <div class="panel">
+            <h2>每日候选</h2>
+            <p class="subtle">来自 GitHub 搜索，还没有晋升主榜。先看描述和命中线索，确认是成品再收录。</p>
+          </div>
+          <div id="candidate-grid"></div>
+        </section>
+        <section id="charts" class="view" data-view="charts" hidden>
+          <div class="charts">
+            <article class="chart-card"><h2>类型分布</h2><div id="category-chart"></div></article>
+            <article class="chart-card"><h2>证据等级</h2><div id="evidence-chart"></div></article>
+            <article class="chart-card"><h2>外链健康</h2><div id="link-chart"></div></article>
+            <article class="chart-card"><h2>已追踪仓库的 Stars</h2><div id="star-chart"></div></article>
+          </div>
+          <div class="table-wrap" style="margin-top:12px">
             <table>
-              <thead>
-                <tr>
-                  <th>来源</th>
-                  <th>用途</th>
-                  <th>入口</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>Awesome Vibecoded Apps</td><td>跨平台成品项目种子源</td><td><a class="table-link" href="https://github.com/levz0r/awesome-vibecoded-apps" target="_blank" rel="noreferrer">打开</a></td></tr>
-                <tr><td>Awesome AI-Built Games</td><td>AI-built 游戏项目种子源</td><td><a class="table-link" href="https://github.com/lappemic/awesome-ai-built-games" target="_blank" rel="noreferrer">打开</a></td></tr>
-                <tr><td>AI Built Games</td><td>游戏目录，适合发现可体验项目</td><td><a class="table-link" href="https://aibuiltgames.com/" target="_blank" rel="noreferrer">打开</a></td></tr>
-                <tr><td>All AI Games</td><td>游戏目录，需二次核对证据</td><td><a class="table-link" href="https://allaigames.com/" target="_blank" rel="noreferrer">打开</a></td></tr>
-                <tr><td>本仓库 Markdown 备份</td><td>保留可复制、可归档的清单文本</td><td><a class="table-link" href="./相关性资源集/AI_Coding优秀项目_全网高相关性项目清单.md" target="_blank" rel="noreferrer">精选 MD</a></td></tr>
-              </tbody>
+              <thead><tr><th>项目</th><th>Stars</th><th>Forks</th><th>语言</th><th>License</th><th>最近 Push</th></tr></thead>
+              <tbody id="metadata-table"></tbody>
             </table>
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
+        <section id="resources" class="view" data-view="resources" hidden>
+          <div class="panel">
+            <h2>怎么读</h2>
+            <div class="legend-grid">
+              <div><strong>一句为什么</strong><p class="subtle">每条的学习点说明它为什么值得拆，不只是贴一个链接。</p></div>
+              <div><strong>证据 A / B / C</strong><p class="subtle">A 是作者或项目页写明的；B 来自可信同类清单；C 还要人工复核。</p></div>
+              <div><strong>工具标签</strong><p class="subtle">从证据原文抽出 Claude Code、Cursor、Lovable、Codex、Copilot 等，不另写一套说法。</p></div>
+            </div>
+          </div>
+          <div class="panel">
+            <h2>相关清单</h2>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>来源</th><th>用途</th><th>入口</th></tr></thead>
+                <tbody>
+                  <tr><td>Awesome Vibecoded Apps</td><td>跨平台成品种子</td><td><a href="https://github.com/levz0r/awesome-vibecoded-apps">打开</a></td></tr>
+                  <tr><td>Awesome AI-Built Games</td><td>游戏种子</td><td><a href="https://github.com/lappemic/awesome-ai-built-games">打开</a></td></tr>
+                  <tr><td>Awesome Vibe Coding</td><td>方法论，不是成品榜</td><td><a href="https://github.com/filipecalegario/awesome-vibe-coding">打开</a></td></tr>
+                  <tr><td>本仓库 Markdown</td><td>可归档的总表和学习路线</td><td><a href="./相关性资源集/AI_Coding优秀项目_全网高相关性项目清单.md">精选 MD</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer class="wrap">1.0 目录站。数据以 <code>data/projects.json</code> 为准，页面按外链检查和 GitHub 元数据标注状态。</footer>
 
-    <footer>
-      <div class="wrap">数据每日由 GitHub Actions 更新；页面优先展示可理解、可点击、可复核的项目线索。</div>
-    </footer>
+    <script type="module">
+      import { categoryLabel, hasSource, matchesFilters, sortItems, toolsFor, CATEGORY_LABELS } from "./scripts/catalog-model.mjs";
 
-    <script>
       const state = {
-        activeView: "featured",
+        view: "featured",
+        mode: "cards",
+        query: "",
+        category: "",
+        confidence: "",
+        linkState: "",
+        tool: "",
+        sourceOnly: false,
+        sort: "score",
+        trackId: "",
         projects: [],
         candidates: [],
         metadata: null,
         links: null,
-        query: "",
-        category: "",
-        linkState: ""
+        tracks: []
       };
 
+      const linkText = { ok: "可访问", maintenance: "维护中", broken: "疑似失效", unknown: "无法确认" };
       const views = [...document.querySelectorAll("[data-view]")];
-      const viewButtons = [...document.querySelectorAll("[data-view-button]")];
-      const searchInput = document.querySelector("#search");
-      const categorySelect = document.querySelector("#category");
-      const linkStateSelect = document.querySelector("#link-state");
 
-      const confidenceText = {
-        A: "作者或项目页明确说明 AI coding 参与",
-        B: "可信清单收录，原始证据待补强",
-        C: "自动发现或社区线索，需要人工复核"
-      };
-
-      const linkStateText = {
-        ok: "可访问",
-        maintenance: "维护中",
-        broken: "疑似失效",
-        unknown: "脚本无法确认"
-      };
-
-      async function loadJson(path, fallback) {
+      async function loadJson(url, fallback) {
         try {
-          const response = await fetch(path, { cache: "no-store" });
+          const response = await fetch(url, { cache: "no-store" });
           if (!response.ok) return fallback;
           return response.json();
         } catch {
@@ -767,276 +374,310 @@
 
       function escapeHtml(value) {
         return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-          "&": "&amp;",
-          "<": "&lt;",
-          ">": "&gt;",
-          '"': "&quot;",
-          "'": "&#039;"
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;"
         }[char]));
       }
 
-      function linkMap() {
-        const map = new Map();
-        for (const item of state.links?.results ?? []) {
-          map.set(item.url, item);
-        }
-        return map;
+      function safeUrl(url) {
+        try {
+          const parsed = new URL(url, window.location.href);
+          if (parsed.protocol === "https:" || parsed.protocol === "http:") return parsed.href;
+        } catch { /* ignore invalid urls */ }
+        return "";
       }
 
-      function getPrimaryUrl(item) {
-        return item.url || item.github || "";
+      function metaFor(item) {
+        return state.metadata?.metadata?.find((meta) => meta.htmlUrl && item.github && meta.htmlUrl.replace(/\/$/, "") === item.github.replace(/\/$/, "")) || null;
       }
 
-      function getLinkInfo(item) {
-        const url = getPrimaryUrl(item);
-        const info = linkMap().get(url);
+      function linkFor(item) {
+        const url = item.url || item.github || "";
+        const info = (state.links?.results ?? []).find((entry) => entry.url === url);
         if (info) return info;
-        if (!url) return { state: "unknown", title: "无体验入口" };
-        return { state: "unknown", title: "未检查" };
+        return { state: url ? "unknown" : "unknown", title: url ? "未检查" : "无入口" };
       }
 
-      function statusPill(item) {
-        const info = getLinkInfo(item);
-        const stateName = linkStateText[info.state] ?? "脚本无法确认";
-        const detail = info.status ? `HTTP ${info.status}` : (info.error || info.title || "");
-        return `<span class="pill ${info.state}" title="${escapeHtml(detail)}">${stateName}</span>`;
+      function activeSource() {
+        return state.view === "candidates" ? state.candidates : state.projects;
       }
 
-      function scoreLabel(item) {
-        if (item.score) return `${item.score}/10`;
-        return `发现 ${item.discoveryScore ?? "-"}`;
+      function currentTrack() {
+        return state.tracks.find((track) => track.id === state.trackId) || null;
       }
 
-      function searchableText(item) {
-        return [
-          item.name,
-          item.fullName,
-          item.category,
-          item.learnFrom,
-          item.description,
-          item.aiCodingEvidence,
-          item.queryHits?.join(" ")
-        ].filter(Boolean).join(" ").toLowerCase();
+      function filtered() {
+        const track = currentTrack();
+        const filters = {
+          ...state,
+          trackNames: track && state.view === "featured" ? new Set(track.projects) : null
+        };
+        const items = activeSource().filter((item) => matchesFilters(item, filters, (entry) => linkFor(entry).state));
+        return sortItems(items, state.sort, metaFor);
       }
 
-      function itemPassesFilter(item) {
-        const query = state.query.trim().toLowerCase();
-        if (query && !searchableText(item).includes(query)) return false;
-        if (state.category && item.category !== state.category) return false;
-        if (state.linkState) {
-          const linkInfo = getLinkInfo(item);
-          if (linkInfo.state !== state.linkState) return false;
-        }
-        return true;
+      function hasFilters() {
+        return Boolean(state.query || state.category || state.confidence || state.linkState || state.tool || state.sourceOnly || state.trackId);
       }
 
-      function renderCard(item, mode) {
+      function setView(view) {
+        state.view = view;
+        views.forEach((section) => {
+          const on = section.dataset.view === view;
+          section.hidden = !on;
+          section.classList.toggle("active", on);
+        });
+        document.querySelectorAll("[data-view-button]").forEach((button) => {
+          button.classList.toggle("active", button.dataset.viewButton === view);
+        });
+        const browsing = view === "featured" || view === "candidates";
+        document.getElementById("toolbar").hidden = !browsing;
+        document.querySelector(".toolbar-actions").hidden = !browsing;
+        document.getElementById("result-line").hidden = !browsing;
+        if (view === "charts") renderCharts();
+        history.replaceState(null, "", `#${view}`);
+        render();
+      }
+
+      function renderNav() {
+        const source = state.view === "candidates" ? state.candidates : state.projects;
+        const counts = source.reduce((map, item) => {
+          map.set(item.category, (map.get(item.category) || 0) + 1);
+          return map;
+        }, new Map());
+        const categories = [["", "全部", source.length], ...Object.keys(CATEGORY_LABELS)
+          .filter((key) => counts.get(key))
+          .map((key) => [key, categoryLabel(key), counts.get(key)])];
+        document.getElementById("category-nav").innerHTML = categories.map(([id, label, count]) =>
+          `<button type="button" data-category="${escapeHtml(id)}" class="${state.category === id ? "active" : ""}">${escapeHtml(label)} <span class="count">${count}</span></button>`
+        ).join("");
+        document.getElementById("track-nav").innerHTML = state.tracks.map((track) =>
+          `<button type="button" data-track="${escapeHtml(track.id)}" class="${state.trackId === track.id ? "active" : ""}">${escapeHtml(track.name)}</button>`
+        ).join("");
+        const tools = [...new Set(source.flatMap((item) => toolsFor(item.aiCodingEvidence || "")))];
+        const toolSelect = document.getElementById("tool");
+        const current = state.tool;
+        toolSelect.innerHTML = `<option value="">全部工具</option>${tools.map((tool) => `<option value="${escapeHtml(tool)}">${escapeHtml(tool)}</option>`).join("")}`;
+        toolSelect.value = tools.includes(current) ? current : "";
+        state.tool = toolSelect.value;
+      }
+
+      function renderStats() {
+        const links = state.links?.results ?? [];
+        document.getElementById("stat-projects").textContent = state.projects.length;
+        document.getElementById("stat-source").textContent = state.projects.filter(hasSource).length;
+        document.getElementById("stat-candidates").textContent = state.candidates.length;
+        document.getElementById("stat-ok").textContent = links.filter((item) => item.state === "ok").length;
+        document.getElementById("stat-updated").textContent = (state.metadata?.generatedAt || state.links?.generatedAt || "").slice(0, 10) || "-";
+      }
+
+      function card(item, mode) {
         const title = item.fullName || item.name;
-        const primaryUrl = getPrimaryUrl(item);
-        const titleHtml = primaryUrl
-          ? `<a href="${escapeHtml(primaryUrl)}" target="_blank" rel="noreferrer">${escapeHtml(title)}</a>`
-          : escapeHtml(title);
-        const scoreClass = mode === "candidates" ? "score-badge candidate" : "score-badge";
-        const scoreTitle = mode === "featured"
-          ? "相关性评分：越高越适合优先学习，不代表绝对产品质量"
-          : "自动发现分：综合搜索命中、star 和近期活跃度";
-        const evidence = item.aiCodingEvidence || (item.queryHits?.length ? `GitHub Search 命中：${item.queryHits.join("；")}` : "暂无证据说明");
-        const learn = item.learnFrom || item.description || "待补充学习点";
-        const githubMeta = state.metadata?.metadata?.find((meta) => meta.htmlUrl === item.github);
-        const stars = item.stars ?? githubMeta?.stars;
-        const pushed = item.pushedAt || githubMeta?.pushedAt;
-        const linkInfo = getLinkInfo(item);
-        const visitClass = linkInfo.state === "broken" || linkInfo.state === "maintenance" ? "warning" : "primary";
-        const sameUrlAndGithub = item.url && item.github && item.url.replace(/\/$/, "") === item.github.replace(/\/$/, "");
-        const urlIsGithub = item.url && item.url.startsWith("https://github.com/");
-        const visitLabel = sameUrlAndGithub || urlIsGithub ? "打开源码" : (linkInfo.state === "broken" ? "尝试打开" : "打开体验");
-
+        const href = safeUrl(item.url || item.github || "");
+        const github = safeUrl(item.github || "");
+        const info = linkFor(item);
+        const meta = metaFor(item);
+        const stars = item.stars ?? meta?.stars;
+        const tools = toolsFor(item.aiCodingEvidence || "");
+        const score = item.score ? `${item.score}/10` : `发现 ${item.discoveryScore ?? "-"}`;
+        const visitClass = info.state === "broken" || info.state === "maintenance" ? "warning" : "primary";
+        const same = item.url && item.github && item.url.replace(/\/$/, "") === item.github.replace(/\/$/, "");
         return `
-          <article class="card">
+          <article class="card" id="card-${escapeHtml(item.name).replace(/\s+/g, "-")}">
             <div class="card-header">
-              <h2>${titleHtml}</h2>
-              <span class="${scoreClass}" title="${escapeHtml(scoreTitle)}">${escapeHtml(scoreLabel(item))}</span>
+              <h2>${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noreferrer">${escapeHtml(title)}</a>` : escapeHtml(title)}</h2>
+              <span class="score">${escapeHtml(score)}</span>
             </div>
             <div class="meta">
-              <span class="pill">${escapeHtml(item.category || "未分类")}</span>
-              ${item.confidence ? `<span class="pill" title="${escapeHtml(confidenceText[item.confidence] || "")}">证据 ${escapeHtml(item.confidence)}</span>` : ""}
+              <span class="pill">${escapeHtml(categoryLabel(item.category))}</span>
+              ${item.confidence ? `<span class="pill">证据 ${escapeHtml(item.confidence)}</span>` : ""}
+              ${tools.map((tool) => `<span class="pill">${escapeHtml(tool)}</span>`).join("")}
               ${stars != null ? `<span class="pill">${Number(stars).toLocaleString()} stars</span>` : ""}
-              ${pushed ? `<span class="pill">更新 ${escapeHtml(String(pushed).slice(0, 10))}</span>` : ""}
-              ${statusPill(item)}
+              <span class="pill ${escapeHtml(info.state)}">${escapeHtml(linkText[info.state] || "无法确认")}</span>
             </div>
-            <p class="desc">${escapeHtml(learn)}</p>
-            <p class="evidence">${escapeHtml(evidence)}</p>
+            <p class="desc">${escapeHtml(item.learnFrom || item.description || "待补充学习点")}</p>
+            <p class="evidence">${escapeHtml(item.aiCodingEvidence || "")}</p>
             <div class="links">
-              ${item.url ? `<a class="${visitClass}" href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${visitLabel}</a>` : ""}
-              ${item.github && !sameUrlAndGithub ? `<a href="${escapeHtml(item.github)}" target="_blank" rel="noreferrer">源码</a>` : ""}
-              ${!item.url && !item.github ? `<button type="button" disabled>暂无入口</button>` : ""}
+              ${href ? `<a class="${visitClass}" href="${escapeHtml(href)}" target="_blank" rel="noreferrer">${info.state === "broken" ? "尝试打开" : "打开"}</a>` : ""}
+              ${github && !same ? `<a href="${escapeHtml(github)}" target="_blank" rel="noreferrer">源码</a>` : ""}
             </div>
-          </article>
-        `;
+          </article>`;
       }
 
-      function renderList(mode) {
-        const source = mode === "featured" ? state.projects : state.candidates;
-        const target = document.querySelector(mode === "featured" ? "#featured-grid" : "#candidate-grid");
-        const list = source.filter(itemPassesFilter).slice(0, mode === "featured" ? 120 : 90);
-        target.innerHTML = list.length
-          ? list.map((item) => renderCard(item, mode)).join("")
-          : `<div class="empty">没有匹配的项目。</div>`;
-      }
-
-      function setActiveView(view) {
-        state.activeView = view;
-        views.forEach((item) => item.classList.toggle("active", item.dataset.view === view));
-        viewButtons.forEach((button) => button.classList.toggle("active", button.dataset.viewButton === view));
-        if (view === "charts") renderCharts();
-        if (view === "featured") renderList("featured");
-        if (view === "candidates") renderList("candidates");
-        history.replaceState(null, "", `#${view}`);
-      }
-
-      function updateStats() {
-        const links = state.links?.results ?? [];
-        const ok = links.filter((item) => item.state === "ok").length;
-        const risky = links.filter((item) => item.state === "broken" || item.state === "maintenance").length;
-        document.querySelector("#stat-projects").textContent = state.projects.length;
-        document.querySelector("#stat-candidates").textContent = state.candidates.length;
-        document.querySelector("#stat-ok").textContent = ok;
-        document.querySelector("#stat-risk").textContent = risky;
-        document.querySelector("#stat-updated").textContent = (state.metadata?.generatedAt || state.links?.generatedAt || "").slice(0, 10) || "-";
-      }
-
-      function populateCategories() {
-        const categories = [...new Set([...state.projects, ...state.candidates].map((item) => item.category).filter(Boolean))].sort();
-        categorySelect.innerHTML = `<option value="">全部类型</option>${categories.map((item) => `<option value="${escapeHtml(item)}">${escapeHtml(item)}</option>`).join("")}`;
-      }
-
-      function lineChart(values, options = {}) {
-        if (!values.length) return `<p class="subtle">暂无数据</p>`;
-        const width = 680;
-        const height = 210;
-        const pad = 28;
-        const min = Math.min(...values.map((item) => item.value));
-        const max = Math.max(...values.map((item) => item.value));
-        const span = max - min || 1;
-        const points = values.map((item, index) => {
-          const x = pad + (index / Math.max(values.length - 1, 1)) * (width - pad * 2);
-          const y = height - pad - ((item.value - min) / span) * (height - pad * 2);
-          return { ...item, x, y };
-        });
-        const path = points.map((point, index) => `${index ? "L" : "M"} ${point.x.toFixed(1)} ${point.y.toFixed(1)}`).join(" ");
-        return `
-          <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeHtml(options.label || "趋势图")}">
-            <line x1="${pad}" y1="${height - pad}" x2="${width - pad}" y2="${height - pad}" stroke="#d9e0e7" />
-            <line x1="${pad}" y1="${pad}" x2="${pad}" y2="${height - pad}" stroke="#d9e0e7" />
-            <path d="${path}" fill="none" stroke="${options.color || "#0e7c66"}" stroke-width="3" />
-            ${points.map((point) => `<circle cx="${point.x.toFixed(1)}" cy="${point.y.toFixed(1)}" r="4" fill="${options.color || "#0e7c66"}"><title>${escapeHtml(point.label)}: ${point.value}</title></circle>`).join("")}
-            <text x="${pad}" y="18" fill="#627083" font-size="12">max ${max.toLocaleString()}</text>
-            <text x="${pad}" y="${height - 6}" fill="#627083" font-size="12">min ${min.toLocaleString()}</text>
-          </svg>
-        `;
-      }
-
-      function barChart(items, options = {}) {
-        if (!items.length) return `<p class="subtle">暂无数据</p>`;
-        const max = Math.max(...items.map((item) => item.value), 1);
-        return items.map((item) => {
-          const pct = Math.max(4, (item.value / max) * 100);
-          return `
-            <div style="display:grid;grid-template-columns:120px 1fr 48px;gap:10px;align-items:center;margin:10px 0;">
-              <span class="subtle">${escapeHtml(item.label)}</span>
-              <span style="height:12px;border-radius:999px;background:#e8edf2;overflow:hidden;">
-                <span style="display:block;width:${pct}%;height:100%;background:${options.color || "#0e7c66"};"></span>
-              </span>
-              <strong style="text-align:right;">${item.value.toLocaleString()}</strong>
-            </div>
-          `;
+      function table(items) {
+        const rows = items.map((item) => {
+          const href = safeUrl(item.url || item.github || "");
+          const info = linkFor(item);
+          const meta = metaFor(item);
+          const stars = item.stars ?? meta?.stars;
+          return `<tr>
+            <td>${href ? `<a href="${escapeHtml(href)}" target="_blank" rel="noreferrer">${escapeHtml(item.name)}</a>` : escapeHtml(item.name)}</td>
+            <td>${escapeHtml(categoryLabel(item.category))}</td>
+            <td>${escapeHtml(item.score ?? item.discoveryScore ?? "-")}</td>
+            <td>${escapeHtml(item.confidence || "-")}</td>
+            <td>${escapeHtml(toolsFor(item.aiCodingEvidence || "").join("、") || "-")}</td>
+            <td>${stars != null ? Number(stars).toLocaleString() : "-"}</td>
+            <td>${escapeHtml(linkText[info.state] || "无法确认")}</td>
+            <td>${escapeHtml(item.learnFrom || item.description || "")}</td>
+          </tr>`;
         }).join("");
+        return `<div class="table-wrap"><table>
+          <thead><tr><th>名称</th><th>类型</th><th>相关性</th><th>证据</th><th>工具</th><th>Stars</th><th>外链</th><th>为什么在榜上</th></tr></thead>
+          <tbody>${rows || `<tr><td colspan="8">没有匹配的项目。</td></tr>`}</tbody>
+        </table></div>`;
+      }
+
+      function renderList(targetId, items, mode) {
+        const target = document.getElementById(targetId);
+        if (!items.length) {
+          target.innerHTML = `<div class="empty">没有匹配的项目。</div>`;
+          return;
+        }
+        target.innerHTML = state.mode === "table"
+          ? table(items)
+          : `<div class="grid">${items.map((item) => card(item, mode)).join("")}</div>`;
+      }
+
+      function renderSpotlight(items) {
+        const spot = document.getElementById("spotlight");
+        const show = state.view === "featured" && !hasFilters();
+        spot.hidden = !show;
+        if (!show) return;
+        const top = [...state.projects].sort((a, b) => b.score - a.score).slice(0, 3);
+        spot.innerHTML = top.map((item, index) => {
+          const href = safeUrl(item.url || item.github || "");
+          return `<article>
+            <p class="kicker">${index === 0 ? "先看这个" : `推荐 ${index + 1}`}</p>
+            <h2>${href ? `<a href="${escapeHtml(href)}">${escapeHtml(item.name)}</a>` : escapeHtml(item.name)}</h2>
+            <p class="subtle">${escapeHtml(item.learnFrom)}</p>
+          </article>`;
+        }).join("");
+        void items;
+      }
+
+      function bars(rows, color = "var(--accent)") {
+        if (!rows.length) return `<p class="subtle">暂无数据</p>`;
+        const max = Math.max(...rows.map((row) => row.value), 1);
+        return rows.map((row) => `
+          <div class="bar">
+            <span>${escapeHtml(row.label)}</span>
+            <i><b style="width:${Math.max(6, row.value / max * 100)}%;background:${color}"></b></i>
+            <strong>${row.value.toLocaleString()}</strong>
+          </div>`).join("");
       }
 
       function renderCharts() {
-        const scoreValues = state.projects.map((item, index) => ({ label: `${index + 1}. ${item.name}`, value: Number(item.score || 0) }));
-        document.querySelector("#score-chart").innerHTML = lineChart(scoreValues, { label: "精选评分曲线", color: "#0e7c66" });
-
-        const categoryCounts = [...state.projects.reduce((map, item) => {
-          map.set(item.category || "未分类", (map.get(item.category || "未分类") || 0) + 1);
+        const counts = (keyFn) => [...state.projects.reduce((map, item) => {
+          const key = keyFn(item);
+          map.set(key, (map.get(key) || 0) + 1);
           return map;
         }, new Map())].map(([label, value]) => ({ label, value })).sort((a, b) => b.value - a.value);
-        document.querySelector("#category-chart").innerHTML = barChart(categoryCounts, { color: "#2f6fae" });
-
-        const stars = (state.metadata?.metadata ?? [])
-          .filter((item) => item.ok)
-          .sort((a, b) => b.stars - a.stars)
+        document.getElementById("category-chart").innerHTML = bars(counts((item) => categoryLabel(item.category)));
+        document.getElementById("evidence-chart").innerHTML = bars(counts((item) => `证据 ${item.confidence}`), "#2a6499");
+        const linkCounts = Object.entries(state.links?.summary ?? {}).map(([label, value]) => ({ label: linkText[label] || label, value }));
+        document.getElementById("link-chart").innerHTML = bars(linkCounts, "#b64b35");
+        const stars = (state.metadata?.metadata ?? []).filter((item) => item.ok).sort((a, b) => b.stars - a.stars)
           .map((item) => ({ label: item.fullName, value: item.stars }));
-        document.querySelector("#star-chart").innerHTML = lineChart(stars, { label: "GitHub Star 对比", color: "#b98512" });
-
-        const linkCounts = Object.entries(state.links?.summary ?? {}).map(([label, value]) => ({ label: linkStateText[label] || label, value }));
-        document.querySelector("#link-chart").innerHTML = barChart(linkCounts, { color: "#b64b35" });
-
-        const rows = (state.metadata?.metadata ?? []).map((item) => `
+        document.getElementById("star-chart").innerHTML = bars(stars, "#8d6a12");
+        document.getElementById("metadata-table").innerHTML = (state.metadata?.metadata ?? []).map((item) => `
           <tr>
-            <td><a href="${escapeHtml(item.htmlUrl)}" target="_blank" rel="noreferrer">${escapeHtml(item.fullName)}</a></td>
-            <td>${Number(item.stars ?? 0).toLocaleString()}</td>
-            <td>${Number(item.forks ?? 0).toLocaleString()}</td>
+            <td>${item.htmlUrl ? `<a href="${escapeHtml(item.htmlUrl)}">${escapeHtml(item.fullName || `${item.owner}/${item.repo}`)}</a>` : escapeHtml(`${item.owner}/${item.repo}`)}</td>
+            <td>${item.ok ? Number(item.stars ?? 0).toLocaleString() : "失败"}</td>
+            <td>${item.ok ? Number(item.forks ?? 0).toLocaleString() : item.status || "-"}</td>
             <td>${escapeHtml(item.language || "-")}</td>
             <td>${escapeHtml(item.license || "-")}</td>
             <td>${escapeHtml(item.pushedAt ? item.pushedAt.slice(0, 10) : "-")}</td>
-          </tr>
-        `).join("");
-        document.querySelector("#metadata-table").innerHTML = rows || `<tr><td colspan="6">暂无 GitHub 元数据</td></tr>`;
+          </tr>`).join("") || `<tr><td colspan="6">暂无 GitHub 元数据</td></tr>`;
       }
 
-      function rerenderCurrent() {
-        renderList("featured");
-        renderList("candidates");
-        if (state.activeView === "charts") renderCharts();
+      function render() {
+        renderNav();
+        renderStats();
+        const items = state.view === "charts" || state.view === "resources" ? [] : filtered();
+        const track = currentTrack();
+        document.getElementById("source-only").classList.toggle("active", state.sourceOnly);
+        document.getElementById("mode-cards").classList.toggle("active", state.mode === "cards");
+        document.getElementById("mode-table").classList.toggle("active", state.mode === "table");
+        document.getElementById("clear").hidden = !hasFilters();
+        const line = document.getElementById("result-line");
+        if (state.view === "featured" || state.view === "candidates") {
+          const total = activeSource().length;
+          line.textContent = `${track && state.view === "featured" ? `${track.name}：${track.summary} ` : ""}显示 ${items.length} / ${total}`;
+        }
+        renderSpotlight(items);
+        if (state.view === "featured") renderList("featured-grid", items, "featured");
+        if (state.view === "candidates") renderList("candidate-grid", items, "candidates");
       }
 
-      async function init() {
-        const [projects, candidates, metadata, links] = await Promise.all([
-          loadJson("./data/projects.json", []),
-          loadJson("./data/hot-candidates.json", []),
-          loadJson("./data/github-metadata.json", null),
-          loadJson("./data/link-check.json", null)
-        ]);
-        state.projects = projects;
-        state.candidates = candidates;
-        state.metadata = metadata;
-        state.links = links;
-        populateCategories();
-        updateStats();
-        rerenderCurrent();
-        const initial = location.hash.replace("#", "");
-        if (["featured", "candidates", "charts", "resources"].includes(initial)) setActiveView(initial);
+      function clearFilters() {
+        state.query = "";
+        state.category = "";
+        state.confidence = "";
+        state.linkState = "";
+        state.tool = "";
+        state.sourceOnly = false;
+        state.trackId = "";
+        document.getElementById("search").value = "";
+        document.getElementById("confidence").value = "";
+        document.getElementById("link-state").value = "";
+        document.getElementById("tool").value = "";
+        render();
       }
 
-      viewButtons.forEach((button) => {
-        button.addEventListener("click", () => setActiveView(button.dataset.viewButton));
+      document.getElementById("view-nav").addEventListener("click", (event) => {
+        const button = event.target.closest("[data-view-button]");
+        if (button) setView(button.dataset.viewButton);
+      });
+      document.getElementById("category-nav").addEventListener("click", (event) => {
+        const button = event.target.closest("[data-category]");
+        if (!button) return;
+        state.category = button.dataset.category;
+        if (state.view !== "featured" && state.view !== "candidates") setView("featured");
+        else render();
+      });
+      document.getElementById("track-nav").addEventListener("click", (event) => {
+        const button = event.target.closest("[data-track]");
+        if (!button) return;
+        state.trackId = state.trackId === button.dataset.track ? "" : button.dataset.track;
+        setView("featured");
+      });
+      document.getElementById("search").addEventListener("input", (event) => { state.query = event.target.value; render(); });
+      document.getElementById("sort").addEventListener("change", (event) => { state.sort = event.target.value; render(); });
+      document.getElementById("confidence").addEventListener("change", (event) => { state.confidence = event.target.value; render(); });
+      document.getElementById("link-state").addEventListener("change", (event) => { state.linkState = event.target.value; render(); });
+      document.getElementById("tool").addEventListener("change", (event) => { state.tool = event.target.value; render(); });
+      document.getElementById("source-only").addEventListener("click", () => { state.sourceOnly = !state.sourceOnly; render(); });
+      document.getElementById("mode-cards").addEventListener("click", () => { state.mode = "cards"; render(); });
+      document.getElementById("mode-table").addEventListener("click", () => { state.mode = "table"; render(); });
+      document.getElementById("clear").addEventListener("click", clearFilters);
+      document.getElementById("random").addEventListener("click", () => {
+        if (state.view !== "featured" && state.view !== "candidates") state.view = "featured";
+        state.mode = "cards";
+        const items = filtered();
+        if (!items.length) return;
+        const pick = items[Math.floor(Math.random() * items.length)];
+        setView(state.view);
+        const node = document.getElementById(`card-${pick.name.replace(/\s+/g, "-")}`);
+        if (node) {
+          node.classList.add("picked");
+          node.scrollIntoView({ block: "center", behavior: "smooth" });
+        }
       });
 
-      document.querySelectorAll("[data-jump-view]").forEach((link) => {
-        link.addEventListener("click", (event) => {
-          event.preventDefault();
-          setActiveView(link.dataset.jumpView);
-          document.querySelector("main").scrollIntoView({ behavior: "smooth" });
-        });
-      });
-
-      searchInput.addEventListener("input", (event) => {
-        state.query = event.target.value;
-        rerenderCurrent();
-      });
-
-      categorySelect.addEventListener("change", (event) => {
-        state.category = event.target.value;
-        rerenderCurrent();
-      });
-
-      linkStateSelect.addEventListener("change", (event) => {
-        state.linkState = event.target.value;
-        rerenderCurrent();
-      });
-
-      init();
+      const [projects, candidates, metadata, links, tracksDoc] = await Promise.all([
+        loadJson("./data/projects.json", []),
+        loadJson("./data/hot-candidates.json", []),
+        loadJson("./data/github-metadata.json", null),
+        loadJson("./data/link-check.json", null),
+        loadJson("./data/tracks.json", { tracks: [] })
+      ]);
+      state.projects = projects;
+      state.candidates = candidates;
+      state.metadata = metadata;
+      state.links = links;
+      state.tracks = tracksDoc.tracks ?? [];
+      const initial = location.hash.replace("#", "");
+      if (["featured", "candidates", "charts", "resources"].includes(initial)) setView(initial);
+      else render();
     </script>
   </body>
 </html>
