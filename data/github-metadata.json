@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:12:57.560Z",
+  "generatedAt": "2026-12-14T17:42:09.089Z",
   "metadata": [
     {
       "owner": "Shpigford",
@@ -76,13 +76,13 @@
       "fullName": "indragiek/Context",
       "htmlUrl": "https://github.com/indragiek/Context",
       "description": "Native macOS client for Model Context Protocol (MCP)",
-      "stars": 810,
+      "stars": 811,
       "forks": 37,
       "openIssues": 12,
       "language": "Swift",
       "license": "MIT",
       "pushedAt": "2026-02-11T05:27:45Z",
-      "updatedAt": "2026-12-09T07:37:16Z",
+      "updatedAt": "2026-12-13T18:23:46Z",
       "archived": false,
       "homepage": null
     },
@@ -105,7 +105,7 @@
       "openIssues": 2,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-12T00:12:35Z",
+      "pushedAt": "2026-12-14T07:41:22Z",
       "updatedAt": "2026-11-16T16:27:43Z",
       "archived": false,
       "homepage": "https://lev.engineer"
