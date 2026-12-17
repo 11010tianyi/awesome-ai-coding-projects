@@ -6,8 +6,8 @@
     "url": "https://keygraph.io/",
     "github": "https://github.com/KeygraphHQ/shannon",
     "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-    "stars": 54558,
-    "forks": 6672,
+    "stars": 54677,
+    "forks": 6433,
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "topics": [
@@ -34,7 +34,7 @@
     ],
     "pushedAt": "2026-12-02T09:11:25Z",
     "discoveredAt": "2026-09-03T07:14:57.450Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded\" in:readme,description",
       "\"vibe-coded\" in:readme,description",
@@ -202,8 +202,8 @@
     "url": "https://appwrite.io",
     "github": "https://github.com/appwrite/appwrite",
     "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "stars": 58960,
-    "forks": 5929,
+    "stars": 58986,
+    "forks": 5931,
     "language": "TypeScript",
     "license": "BSD-3-Clause",
     "topics": [
@@ -228,9 +228,9 @@
       "swift",
       "web"
     ],
-    "pushedAt": "2026-12-16T13:33:16Z",
+    "pushedAt": "2026-12-17T08:34:36Z",
     "discoveredAt": "2026-09-24T07:40:35.049Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded\" in:readme,description",
       "\"vibe-coded\" in:readme,description"
@@ -248,8 +248,8 @@
     "url": "https://mem0.ai",
     "github": "https://github.com/mem0ai/mem0",
     "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-    "stars": 70576,
-    "forks": 8446,
+    "stars": 70609,
+    "forks": 8456,
     "language": "Python",
     "license": "Apache-2.0",
     "topics": [
@@ -270,7 +270,7 @@
     ],
     "pushedAt": "2026-12-16T11:30:24Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -391,8 +391,8 @@
     "url": "https://cloudcli.ai",
     "github": "https://github.com/siteboon/claudecodeui",
     "description": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
-    "stars": 15028,
-    "forks": 2236,
+    "stars": 15042,
+    "forks": 2237,
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "topics": [
@@ -410,9 +410,9 @@
       "react",
       "ui"
     ],
-    "pushedAt": "2026-12-15T15:53:54Z",
+    "pushedAt": "2026-12-17T08:25:51Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Claude Code\" in:readme,description"
     ],
@@ -429,8 +429,8 @@
     "url": "https://github.com/github/CopilotForXcode",
     "github": "https://github.com/github/CopilotForXcode",
     "description": "AI coding assistant for Xcode",
-    "stars": 6446,
-    "forks": 2139,
+    "stars": 6444,
+    "forks": 2140,
     "language": "Swift",
     "license": "MIT",
     "topics": [
@@ -446,7 +446,7 @@
     ],
     "pushedAt": "2026-12-10T13:18:21Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"Copilot agent\" app in:readme,description"
     ],
@@ -619,8 +619,8 @@
     "url": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
     "github": "https://github.com/Anil-matcha/Open-Generative-AI",
     "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-    "stars": 39107,
-    "forks": 7519,
+    "stars": 39191,
+    "forks": 7539,
     "language": "JavaScript",
     "license": "MIT",
     "topics": [
@@ -647,7 +647,7 @@
     ],
     "pushedAt": "2026-12-15T15:26:10Z",
     "discoveredAt": "2026-09-18T07:28:33.134Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -664,7 +664,7 @@
     "url": "https://www.vadoo.tv/ai-youtube-shorts-generator",
     "github": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
     "description": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.",
-    "stars": 6816,
+    "stars": 6820,
     "forks": 1263,
     "language": "Python",
     "license": "MIT",
@@ -692,7 +692,7 @@
     ],
     "pushedAt": "2026-12-11T15:20:49Z",
     "discoveredAt": "2026-09-18T07:28:33.134Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -744,8 +744,8 @@
     "url": "https://freemytv.io",
     "github": "https://github.com/simbasjungles/free-my-tv",
     "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
-    "stars": 7196,
-    "forks": 1299,
+    "stars": 7206,
+    "forks": 1302,
     "language": "Java",
     "license": "MIT",
     "topics": [
@@ -763,7 +763,7 @@
     ],
     "pushedAt": "2026-12-07T10:02:10Z",
     "discoveredAt": "2026-10-21T07:48:33.780Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Claude Code\" in:readme,description"
     ],
@@ -780,8 +780,8 @@
     "url": "https://www.prisma.io",
     "github": "https://github.com/prisma/orm",
     "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
-    "stars": 47825,
-    "forks": 2631,
+    "stars": 47828,
+    "forks": 2622,
     "language": "TypeScript",
     "license": "Apache-2.0",
     "topics": [
@@ -806,9 +806,9 @@
       "sqlserver",
       "typescript"
     ],
-    "pushedAt": "2026-12-16T13:31:53Z",
+    "pushedAt": "2026-12-17T07:30:44Z",
     "discoveredAt": "2026-10-23T07:42:04.815Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"Copilot agent\" app in:readme,description"
     ],
@@ -858,8 +858,8 @@
     "url": "http://www.bisheng.ai",
     "github": "https://github.com/dataelement/bisheng",
     "description": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.",
-    "stars": 12642,
-    "forks": 2101,
+    "stars": 12645,
+    "forks": 2102,
     "language": "Python",
     "license": "Apache-2.0",
     "topics": [
@@ -883,9 +883,9 @@
       "rag",
       "workflow"
     ],
-    "pushedAt": "2026-12-16T12:59:07Z",
+    "pushedAt": "2026-12-17T07:41:26Z",
     "discoveredAt": "2026-11-07T08:56:37.038Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -917,7 +917,7 @@
     ],
     "pushedAt": "2026-11-15T10:16:03Z",
     "discoveredAt": "2026-11-16T09:55:11.761Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -934,14 +934,14 @@
     "url": "https://github.com/SideloadLabs/Eevee-Alt-Source/raw/refs/heads/main/apps.json",
     "github": "https://github.com/SideloadLabs/EeveeSpotifyReincarnated",
     "description": "Enhancing your Spotify experience on iOS",
-    "stars": 2164,
-    "forks": 8078,
+    "stars": 2175,
+    "forks": 8116,
     "language": "Objective-C",
     "license": "GPL-3.0",
     "topics": [],
-    "pushedAt": "2026-12-13T20:10:53Z",
+    "pushedAt": "2026-12-16T14:17:04Z",
     "discoveredAt": "2026-11-16T09:55:11.761Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -958,8 +958,8 @@
     "url": "https://github.com/Gamer92000/echo-dot-assist",
     "github": "https://github.com/Gamer92000/echo-dot-assist",
     "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-    "stars": 2450,
-    "forks": 215,
+    "stars": 2488,
+    "forks": 219,
     "language": "C",
     "license": "MIT",
     "topics": [
@@ -971,9 +971,9 @@
       "sendspin",
       "voice-assistant"
     ],
-    "pushedAt": "2026-12-14T00:58:21Z",
+    "pushedAt": "2026-12-17T02:45:32Z",
     "discoveredAt": "2026-11-22T09:56:00.114Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibecoded\" in:readme,description"
     ],
@@ -990,8 +990,8 @@
     "url": "https://status.openbot.run/",
     "github": "https://github.com/openbot-hub/openbot",
     "description": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
-    "stars": 17340,
-    "forks": 1723,
+    "stars": 17547,
+    "forks": 1746,
     "language": "TypeScript",
     "license": "NOASSERTION",
     "topics": [
@@ -1004,9 +1004,9 @@
       "solidjs",
       "typescript"
     ],
-    "pushedAt": "2026-12-16T13:34:52Z",
+    "pushedAt": "2026-12-17T08:33:56Z",
     "discoveredAt": "2026-12-15T21:51:31.427Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"Copilot agent\" app in:readme,description"
     ],
@@ -1014,6 +1014,30 @@
     "status": "candidate",
     "discoveryScore": 78,
     "aiCodingEvidence": "GitHub 搜索命中：\"Copilot agent\" app in:readme,description",
+    "learnFrom": "待人工复核：确认是否为 AI coding 成品项目，以及是否值得晋升主榜"
+  },
+  {
+    "name": "nanoid",
+    "fullName": "ai/nanoid",
+    "category": "Web App",
+    "url": "https://zelark.github.io/nano-id-cc/",
+    "github": "https://github.com/ai/nanoid",
+    "description": "A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript",
+    "stars": 27146,
+    "forks": 1110,
+    "language": "JavaScript",
+    "license": "MIT",
+    "topics": [],
+    "pushedAt": "2026-12-16T15:35:26Z",
+    "discoveredAt": "2026-12-17T08:36:41.643Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
+    "queryHits": [
+      "\"bolt.new\" in:readme,description"
+    ],
+    "confidence": "C",
+    "status": "candidate",
+    "discoveryScore": 78,
+    "aiCodingEvidence": "GitHub 搜索命中：\"bolt.new\" in:readme,description",
     "learnFrom": "待人工复核：确认是否为 AI coding 成品项目，以及是否值得晋升主榜"
   },
   {
@@ -1047,8 +1071,8 @@
     "url": "https://openlair.github.io/dr-claw/",
     "github": "https://github.com/OpenLAIR/dr-claw",
     "description": "A Super AI Lab with massive AI Doctors as Assistants. Best IDE for Research via AI Power. ",
-    "stars": 1214,
-    "forks": 148,
+    "stars": 1215,
+    "forks": 149,
     "language": "JavaScript",
     "license": "NOASSERTION",
     "topics": [
@@ -1064,7 +1088,7 @@
     ],
     "pushedAt": "2026-12-09T13:09:16Z",
     "discoveredAt": "2026-07-17T05:24:47.238Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Claude Code\" in:readme,description"
     ],
@@ -1147,7 +1171,7 @@
     ],
     "pushedAt": "2026-11-02T21:49:44Z",
     "discoveredAt": "2026-12-06T10:34:40.943Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded app\" in:readme,description"
     ],
@@ -1164,8 +1188,8 @@
     "url": "https://discord.gg/tvWcb28vBZ",
     "github": "https://github.com/jojodogm-ctrl/emufii",
     "description": "One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII.",
-    "stars": 910,
-    "forks": 22,
+    "stars": 997,
+    "forks": 23,
     "language": "Kotlin",
     "license": "AGPL-3.0",
     "topics": [
@@ -1177,15 +1201,15 @@
       "retrogaming",
       "wireguard"
     ],
-    "pushedAt": "2026-11-17T22:59:26Z",
+    "pushedAt": "2026-12-12T16:32:52Z",
     "discoveredAt": "2026-10-14T07:47:30.272Z",
-    "lastSeenAt": "2026-12-10T16:59:05.937Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Claude Code\" in:readme,description"
     ],
     "confidence": "C",
     "status": "candidate",
-    "discoveryScore": 75,
+    "discoveryScore": 76,
     "aiCodingEvidence": "GitHub 搜索命中：\"built with Claude Code\" in:readme,description",
     "learnFrom": "待人工复核：确认是否为 AI coding 成品项目，以及是否值得晋升主榜"
   },
@@ -1318,7 +1342,7 @@
     ],
     "pushedAt": "2026-12-14T11:15:01Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -1482,14 +1506,14 @@
     "url": "https://figicam.lovable.app/",
     "github": "https://github.com/AppleJuiceIzy/figicam",
     "description": "a functional camera that offers the experience of film but the flexibility of a digicam, custom built for <$100",
-    "stars": 72,
+    "stars": 73,
     "forks": 3,
     "language": "C++",
     "license": "MIT",
     "topics": [],
     "pushedAt": "2026-11-23T04:32:48Z",
     "discoveredAt": "2026-11-18T10:21:13.579Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Lovable\" in:readme,description",
       "\"built with Lovable\" app in:readme,description"
@@ -1535,7 +1559,7 @@
     ],
     "pushedAt": "2026-11-28T04:18:35Z",
     "discoveredAt": "2026-08-22T03:11:14.154Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -1568,7 +1592,7 @@
     ],
     "pushedAt": "2026-05-23T11:52:19Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Claude Code\" in:readme,description"
     ],
@@ -1585,14 +1609,14 @@
     "url": "https://github.com/rdumasia303/deepseek_ocr_app",
     "github": "https://github.com/rdumasia303/deepseek_ocr_app",
     "description": "A quick vibe coded app for deepseek OCR",
-    "stars": 1901,
+    "stars": 1902,
     "forks": 315,
     "language": "JavaScript",
     "license": "MIT",
     "topics": [],
     "pushedAt": "2026-03-31T08:03:16Z",
     "discoveredAt": "2026-06-01T13:58:37.765Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded app\" in:readme,description"
     ],
@@ -1640,7 +1664,7 @@
     "topics": [],
     "pushedAt": "2024-09-05T13:30:40Z",
     "discoveredAt": "2026-10-29T08:39:05.136Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -1688,13 +1712,14 @@
     "category": "Mobile App",
     "url": "https://github.com/Shimku/OSoniPodNano",
     "github": "https://github.com/Shimku/OSoniPodNano",
-    "description": "Android 1.6-5.0, Sailfish OS, webOS, Linux and an on-device chatbot on the iPod nano 7G",
-    "stars": 77,
+    "description": "Android 1.6-5.0, Firefox OS, Sailfish OS, webOS, postmarketOS (Nura), TempleOS, Linux and an on-device chatbot on the iPod nano 7G",
+    "stars": 80,
     "forks": 5,
     "language": "C",
     "license": "MIT",
     "topics": [
       "android",
+      "firefox-os",
       "homebrew",
       "ipod",
       "ipod-nano",
@@ -1702,13 +1727,16 @@
       "linux",
       "linux-kernel",
       "nanoapps",
+      "nura",
+      "postmarketos",
       "retro-computing",
       "sailfish-os",
+      "templeos",
       "webos"
     ],
-    "pushedAt": "2026-12-11T19:00:09Z",
+    "pushedAt": "2026-12-16T17:03:06Z",
     "discoveredAt": "2026-12-12T17:01:21.338Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -1749,7 +1777,7 @@
     "url": "https://www.npmjs.com/package/@yuvrajangadsingh/vibecheck",
     "github": "https://github.com/yuvrajangadsingh/vibecheck",
     "description": "ESLint for AI slop. Detect AI-generated code smells in your JS/TS and Python codebase.",
-    "stars": 28,
+    "stars": 29,
     "forks": 0,
     "language": "TypeScript",
     "license": "NOASSERTION",
@@ -1776,7 +1804,7 @@
     ],
     "pushedAt": "2026-11-16T07:13:37Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -1803,7 +1831,7 @@
     ],
     "pushedAt": "2026-12-04T02:21:04Z",
     "discoveredAt": "2026-09-16T07:46:11.512Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Lovable\" in:readme,description"
     ],
@@ -1881,7 +1909,7 @@
     "topics": [],
     "pushedAt": "2025-12-02T19:16:53Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Lovable\" in:readme,description"
     ],
@@ -1929,7 +1957,7 @@
     "topics": [],
     "pushedAt": "2026-12-06T03:26:19Z",
     "discoveredAt": "2026-06-16T07:46:52.518Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2063,7 +2091,7 @@
     ],
     "pushedAt": "2026-10-17T07:17:10Z",
     "discoveredAt": "2026-06-30T06:35:39.522Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2087,7 +2115,7 @@
     "topics": [],
     "pushedAt": "2026-10-11T15:08:59Z",
     "discoveredAt": "2026-10-12T09:24:48.971Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2111,7 +2139,7 @@
     "topics": [],
     "pushedAt": "2026-04-20T20:17:40Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -2164,7 +2192,7 @@
     ],
     "pushedAt": "2026-01-26T11:12:14Z",
     "discoveredAt": "2026-06-01T13:56:12.854Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"built with Cursor\" in:readme,description"
     ],
@@ -2361,7 +2389,7 @@
     "topics": [],
     "pushedAt": "2026-01-29T22:35:48Z",
     "discoveredAt": "2026-06-01T13:58:37.765Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2590,7 +2618,7 @@
     "topics": [],
     "pushedAt": "2026-05-22T12:41:00Z",
     "discoveredAt": "2026-06-01T13:58:37.765Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2702,7 +2730,7 @@
     "topics": [],
     "pushedAt": "2026-08-04T09:18:16Z",
     "discoveredAt": "2026-08-06T05:29:21.498Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2750,7 +2778,7 @@
     "topics": [],
     "pushedAt": "2025-03-26T18:38:38Z",
     "discoveredAt": "2026-06-01T13:58:37.765Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
@@ -2798,7 +2826,7 @@
     "topics": [],
     "pushedAt": "2026-04-16T18:42:06Z",
     "discoveredAt": "2026-08-13T04:22:57.026Z",
-    "lastSeenAt": "2026-12-16T13:35:14.355Z",
+    "lastSeenAt": "2026-12-17T08:36:41.643Z",
     "queryHits": [
       "\"vibe coded game\" in:readme,description"
     ],
