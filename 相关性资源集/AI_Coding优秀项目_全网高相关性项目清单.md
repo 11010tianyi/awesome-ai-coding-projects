@@ -80,6 +80,7 @@
 | Awesome AI-Built Games | 开源清单 | https://github.com/lappemic/awesome-ai-built-games | 专注 AI-built games | 游戏品类最强入口，可持续补充小游戏/3D 游戏 |
 | AI Built Games | 网站目录 | https://aibuiltgames.com/ | AI 辅助构建游戏目录 | 适合发现可体验游戏，但源码和证据需二次核查 |
 | All AI Games | 网站目录 | https://allaigames.com/ | AI 制作游戏展示 | 与 AI Built Games 类似，可做发现源 |
+| DSH Explore | 网站目录 | [交互看板](https://dshapp.ai/gallery?channel=dashboard&lang=zh) | 可在浏览器中操作的 AI 作品库 | 从咖啡店案例下载 72 行模拟数据，按门店汇总第 7、8 周的销售额，验证为什么 A 店少卖 3 万元，三家店合计只少 2 万元 |
 | Awesome Vibe Coding | 开源清单 | https://github.com/filipecalegario/awesome-vibe-coding | Vibe coding 工具、文章、方法论资源 | 更偏“如何做”，不是成品项目，但适合学习方法论 |
 | Awesome AI Coding Tools | 开源清单 | https://github.com/ai-for-developers/awesome-ai-coding-tools | AI 编程工具集合 | 用来追踪工具生态，不直接作为成品项目榜 |
 | Vibe Coding 指南 | 中文资料库 | https://github.com/2025Emma/vibe-coding-cn | 中文 vibe coding 方法、提示词、技能与资源 | 中文学习入口，适合作为方法论侧参考 |
