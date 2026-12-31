@@ -420,6 +420,16 @@
     "learnFrom": "专注力扩展的权限与体验设计"
   },
   {
+    "name": "Sidefill",
+    "category": "Browser Extension",
+    "url": "https://apps.apple.com/app/id6830004679",
+    "github": "",
+    "score": 7,
+    "confidence": "A",
+    "aiCodingEvidence": "作者（Trappist）说明使用 Claude Code 与 Codex 构建并上架 App Store",
+    "learnFrom": "iPhone Duo 外屏 Safari 全屏排版扩展与买断制上架"
+  },
+  {
     "name": "Aldi Prices",
     "category": "Web App",
     "url": "https://github.com/jimlawruk/aldi-prices",

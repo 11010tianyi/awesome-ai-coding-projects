@@ -68,7 +68,8 @@
 | 42 | **7/10** | **TCKR** | Windows App+开源 | https://github.com/krypdoh/TCKR | awesome-vibecoded-apps 标注 built with Claude | Windows 股票行情小工具，桌面端系统托盘/窗口体验可参考 |
 | 43 | **7/10** | **Markdown Printer** | 浏览器扩展+开源 | https://github.com/levz0r/markdown-printer | awesome-vibecoded-apps 收录 | 网页转格式化 Markdown 的浏览器扩展 |
 | 44 | **7/10** | **DecayBlock** | 浏览器扩展 | https://chromewebstore.google.com/detail/decayblock/lpljcnalipecdlmafjahhdeghgdepdjg | awesome-vibecoded-apps 收录 | 控制网站访问的专注力扩展，轻量但刚需 |
-| 45 | **6.5/10** | **Aldi Prices** | Web App+开源 | https://github.com/jimlawruk/aldi-prices | awesome-vibecoded-apps 标注 all code by Copilot agent | Aldi 商品价格追踪，适合学习价格监控和历史数据展示 |
+| 45 | **7/10** | **Sidefill** | iOS Safari 扩展 | https://apps.apple.com/app/id6830004679 | 作者（Trappist）说明使用 Claude Code 与 Codex 构建 | 让手机版网页铺满 iPhone Duo 外屏 Safari 侧边栏空间的买断制扩展 |
+| 46 | **6.5/10** | **Aldi Prices** | Web App+开源 | https://github.com/jimlawruk/aldi-prices | awesome-vibecoded-apps 标注 all code by Copilot agent | Aldi 商品价格追踪，适合学习价格监控和历史数据展示 |
 
 ---
 
