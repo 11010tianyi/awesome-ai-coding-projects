@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:37:11.320Z",
+  "generatedAt": "2027-01-01T09:56:38.845Z",
   "summary": {
     "ok": 40,
     "unknown": 4,
@@ -11,9 +11,9 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://fly.pieter.com/",
-      "bytes": 8476,
+      "bytes": 8227,
       "title": "fly.pieter.com 2.0",
-      "checkedAt": "2026-12-31T09:36:50.170Z",
+      "checkedAt": "2027-01-01T09:56:19.465Z",
       "state": "ok"
     },
     {
@@ -23,7 +23,7 @@
       "finalUrl": "https://vibesail.com/",
       "bytes": 39948,
       "title": "Free Online Sailing Simulator &amp; Game | VibeSail",
-      "checkedAt": "2026-12-31T09:36:50.440Z",
+      "checkedAt": "2027-01-01T09:56:19.581Z",
       "state": "ok"
     },
     {
@@ -33,7 +33,7 @@
       "finalUrl": "https://society.fail/",
       "bytes": 0,
       "title": "",
-      "checkedAt": "2026-12-31T09:36:51.143Z",
+      "checkedAt": "2027-01-01T09:56:19.912Z",
       "state": "unknown"
     },
     {
@@ -42,7 +42,7 @@
       "status": 200,
       "source": "github-api",
       "title": "Shpigford/society-fail",
-      "checkedAt": "2026-12-31T09:36:51.143Z",
+      "checkedAt": "2027-01-01T09:56:19.912Z",
       "state": "ok"
     },
     {
@@ -50,9 +50,9 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://m4v3k.itch.io/tower-of-time",
-      "bytes": 36587,
+      "bytes": 36572,
       "title": "Tower of Time by m4v3k",
-      "checkedAt": "2026-12-31T09:36:51.309Z",
+      "checkedAt": "2027-01-01T09:56:20.001Z",
       "state": "ok"
     },
     {
@@ -61,7 +61,7 @@
       "status": 200,
       "source": "github-api",
       "title": "maciej-trebacz/tower-of-time-game",
-      "checkedAt": "2026-12-31T09:36:51.309Z",
+      "checkedAt": "2027-01-01T09:56:20.001Z",
       "state": "ok"
     },
     {
@@ -71,7 +71,7 @@
       "finalUrl": "https://arcade.oyster.to/",
       "bytes": 50561,
       "title": "Oyster Arcade",
-      "checkedAt": "2026-12-31T09:36:51.435Z",
+      "checkedAt": "2027-01-01T09:56:20.156Z",
       "state": "ok"
     },
     {
@@ -81,7 +81,7 @@
       "finalUrl": "https://great-taxi-assignment.netlify.app/",
       "bytes": 3570,
       "title": "Great Taxi Assignment: Vibe City",
-      "checkedAt": "2026-12-31T09:36:51.771Z",
+      "checkedAt": "2027-01-01T09:56:20.292Z",
       "state": "ok"
     },
     {
@@ -91,7 +91,7 @@
       "finalUrl": "https://www.vector-tango.com/",
       "bytes": 26657,
       "title": "Vector Tango: Mixed Reality Air Traffic Control for the Meta Quest",
-      "checkedAt": "2026-12-31T09:36:51.930Z",
+      "checkedAt": "2027-01-01T09:56:20.371Z",
       "state": "ok"
     },
     {
@@ -101,7 +101,7 @@
       "finalUrl": "https://www.menugen.app/",
       "bytes": 9727,
       "title": "MenuGen - AI Menu Image Generator",
-      "checkedAt": "2026-12-31T09:36:52.446Z",
+      "checkedAt": "2027-01-01T09:56:20.669Z",
       "state": "ok"
     },
     {
@@ -111,7 +111,7 @@
       "finalUrl": "https://printpigeon.co.uk/",
       "bytes": 209986,
       "title": "PrintPigeon | Send Letters Online UK – Print &amp; Post Letters",
-      "checkedAt": "2026-12-31T09:36:52.601Z",
+      "checkedAt": "2027-01-01T09:56:21.151Z",
       "state": "ok"
     },
     {
@@ -121,7 +121,7 @@
       "finalUrl": "https://dummyforms.com/",
       "bytes": 1703,
       "title": "DummyForms - Create Beautiful Forms in Minutes",
-      "checkedAt": "2026-12-31T09:36:53.027Z",
+      "checkedAt": "2027-01-01T09:56:21.551Z",
       "state": "ok"
     },
     {
@@ -131,7 +131,7 @@
       "finalUrl": "https://mybabylogger.com/",
       "bytes": 81822,
       "title": "MyBabyLogger - #1 Baby Tracker App | Feeding, Sleep &amp; Diaper Tracking",
-      "checkedAt": "2026-12-31T09:36:53.181Z",
+      "checkedAt": "2027-01-01T09:56:21.697Z",
       "state": "ok"
     },
     {
@@ -141,7 +141,7 @@
       "finalUrl": "https://jenicards.com/",
       "bytes": 107,
       "title": "",
-      "checkedAt": "2026-12-31T09:36:53.290Z",
+      "checkedAt": "2027-01-01T09:56:21.846Z",
       "state": "broken"
     },
     {
@@ -151,7 +151,7 @@
       "finalUrl": "https://isometric.nyc/",
       "bytes": 986,
       "title": "Isometric NYC",
-      "checkedAt": "2026-12-31T09:36:53.647Z",
+      "checkedAt": "2027-01-01T09:56:21.965Z",
       "state": "ok"
     },
     {
@@ -160,7 +160,7 @@
       "status": 200,
       "source": "github-api",
       "title": "cannoneyed/isometric-nyc",
-      "checkedAt": "2026-12-31T09:36:53.647Z",
+      "checkedAt": "2027-01-01T09:56:21.965Z",
       "state": "ok"
     },
     {
@@ -170,21 +170,21 @@
       "finalUrl": "https://mixcard.me/",
       "bytes": 33363,
       "title": "MIXCARD — A Playlist Card, Printed and Mailed",
-      "checkedAt": "2026-12-31T09:36:53.964Z",
+      "checkedAt": "2027-01-01T09:56:22.100Z",
       "state": "ok"
     },
     {
       "url": "https://mplscoffee.com",
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-31T09:37:04.016Z",
+      "checkedAt": "2027-01-01T09:56:32.191Z",
       "state": "unknown"
     },
     {
       "url": "https://www.courtsynccalendar.com",
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-31T09:37:04.258Z",
+      "checkedAt": "2027-01-01T09:56:32.360Z",
       "state": "unknown"
     },
     {
@@ -194,7 +194,7 @@
       "finalUrl": "https://joyful-froyo-b4482b.netlify.app/",
       "bytes": 672,
       "title": "LunchBox Buddy - School Lunch Recommendations",
-      "checkedAt": "2026-12-31T09:37:04.658Z",
+      "checkedAt": "2027-01-01T09:56:32.711Z",
       "state": "ok"
     },
     {
@@ -204,7 +204,7 @@
       "finalUrl": "https://mealmuse.ai/",
       "bytes": 2974,
       "title": "MealMuse - Smart Meal Planning, Simplified",
-      "checkedAt": "2026-12-31T09:37:05.283Z",
+      "checkedAt": "2027-01-01T09:56:33.138Z",
       "state": "ok"
     },
     {
@@ -214,7 +214,7 @@
       "finalUrl": "https://cowboy.raymelon.com/",
       "bytes": 19142,
       "title": "Cowboy Shooter - A free-to-play 3D runner shooting game, 100% AI-generated, from game assets to code",
-      "checkedAt": "2026-12-31T09:37:05.451Z",
+      "checkedAt": "2027-01-01T09:56:33.376Z",
       "state": "ok"
     },
     {
@@ -224,7 +224,7 @@
       "finalUrl": "https://geneguessr.brinedew.bio/",
       "bytes": 32022,
       "title": "GeneGuessr - Daily Protein Guessing Game",
-      "checkedAt": "2026-12-31T09:37:05.635Z",
+      "checkedAt": "2027-01-01T09:56:33.562Z",
       "state": "ok"
     },
     {
@@ -234,7 +234,7 @@
       "finalUrl": "https://tikz.dev/editor/",
       "bytes": 1481,
       "title": "TikZ Editor",
-      "checkedAt": "2026-12-31T09:37:06.261Z",
+      "checkedAt": "2027-01-01T09:56:34.323Z",
       "state": "ok"
     },
     {
@@ -244,7 +244,7 @@
       "finalUrl": "https://www.paddles.ai/",
       "bytes": 18668,
       "title": "Paddles | The #1 Pickleball app for AI Analysis, match tracking and personal stats",
-      "checkedAt": "2026-12-31T09:37:06.396Z",
+      "checkedAt": "2027-01-01T09:56:34.425Z",
       "state": "ok"
     },
     {
@@ -254,14 +254,14 @@
       "finalUrl": "https://carbscan.ai/",
       "bytes": 2208,
       "title": "CarbScan – Instantly Count Carbs for Diabetes & Blood Sugar Management",
-      "checkedAt": "2026-12-31T09:37:06.563Z",
+      "checkedAt": "2027-01-01T09:56:34.702Z",
       "state": "ok"
     },
     {
       "url": "https://timelessmemories.me",
       "ok": false,
       "error": "fetch failed",
-      "checkedAt": "2026-12-31T09:37:06.740Z",
+      "checkedAt": "2027-01-01T09:56:34.793Z",
       "state": "unknown"
     },
     {
@@ -271,7 +271,7 @@
       "finalUrl": "https://stories-of-life.vercel.app/",
       "bytes": 806,
       "title": "Stories of Life - Bedtime Stories for Your Family",
-      "checkedAt": "2026-12-31T09:37:06.842Z",
+      "checkedAt": "2027-01-01T09:56:34.941Z",
       "state": "ok"
     },
     {
@@ -281,7 +281,7 @@
       "finalUrl": "https://www.flowbound.app/",
       "bytes": 174688,
       "title": "Flowcus - Get more done with ease and joy",
-      "checkedAt": "2026-12-31T09:37:07.230Z",
+      "checkedAt": "2027-01-01T09:56:35.197Z",
       "state": "ok"
     },
     {
@@ -291,7 +291,7 @@
       "finalUrl": "https://asciitree.reorx.com/",
       "bytes": 1939,
       "title": "ASCII Tree Editor",
-      "checkedAt": "2026-12-31T09:37:07.327Z",
+      "checkedAt": "2027-01-01T09:56:35.289Z",
       "state": "ok"
     },
     {
@@ -299,9 +299,9 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://refetch.io/",
-      "bytes": 314545,
+      "bytes": 316176,
       "title": "Refetch: Latest Tech News &amp; Discussions",
-      "checkedAt": "2026-12-31T09:37:08.165Z",
+      "checkedAt": "2027-01-01T09:56:36.222Z",
       "state": "ok"
     },
     {
@@ -311,7 +311,7 @@
       "finalUrl": "https://beatseek.io/",
       "bytes": 79363,
       "title": "BeatSeek - Professional DJ Track Library | SoundCloud Search Tool",
-      "checkedAt": "2026-12-31T09:37:08.798Z",
+      "checkedAt": "2027-01-01T09:56:36.429Z",
       "state": "ok"
     },
     {
@@ -321,7 +321,7 @@
       "finalUrl": "https://standup-buddy.lovable.app/",
       "bytes": 1381,
       "title": "Standup Buddy",
-      "checkedAt": "2026-12-31T09:37:09.366Z",
+      "checkedAt": "2027-01-01T09:56:37.072Z",
       "state": "ok"
     },
     {
@@ -331,7 +331,7 @@
       "finalUrl": "https://lash-map-tracker.replit.app/",
       "bytes": 1201,
       "title": "Lash Map Tracker — Get the iOS or Android app",
-      "checkedAt": "2026-12-31T09:37:09.533Z",
+      "checkedAt": "2027-01-01T09:56:37.533Z",
       "state": "ok"
     },
     {
@@ -341,7 +341,7 @@
       "finalUrl": "https://howmanylayersidag.se/",
       "bytes": 2299,
       "title": "Index of /",
-      "checkedAt": "2026-12-31T09:37:10.068Z",
+      "checkedAt": "2027-01-01T09:56:37.817Z",
       "state": "ok"
     },
     {
@@ -351,7 +351,7 @@
       "finalUrl": "https://davit.app/",
       "bytes": 26033,
       "title": "Davit - a native macOS UI for Apple containers",
-      "checkedAt": "2026-12-31T09:37:10.209Z",
+      "checkedAt": "2027-01-01T09:56:38.006Z",
       "state": "ok"
     },
     {
@@ -361,7 +361,7 @@
       "finalUrl": "https://spikelog.com/",
       "bytes": 36335,
       "title": "Spikelog - Metrics that tell you when something is off",
-      "checkedAt": "2026-12-31T09:37:10.300Z",
+      "checkedAt": "2027-01-01T09:56:38.239Z",
       "state": "ok"
     },
     {
@@ -370,7 +370,7 @@
       "status": 200,
       "source": "github-api",
       "title": "levz0r/ASCIIKeyboard",
-      "checkedAt": "2026-12-31T09:37:10.300Z",
+      "checkedAt": "2027-01-01T09:56:38.239Z",
       "state": "ok"
     },
     {
@@ -379,7 +379,7 @@
       "status": 200,
       "source": "github-api",
       "title": "indragiek/Context",
-      "checkedAt": "2026-12-31T09:37:10.300Z",
+      "checkedAt": "2027-01-01T09:56:38.239Z",
       "state": "ok"
     },
     {
@@ -389,7 +389,7 @@
       "finalUrl": "https://apps.apple.com/app/poker-slam/id6746056702",
       "bytes": 1146,
       "title": "",
-      "checkedAt": "2026-12-31T09:37:10.527Z",
+      "checkedAt": "2027-01-01T09:56:38.339Z",
       "state": "broken"
     },
     {
@@ -399,7 +399,7 @@
       "finalUrl": "https://play.google.com/store/apps/details?id=com.blobware.crashyzorg",
       "bytes": 1673,
       "title": "Not Found",
-      "checkedAt": "2026-12-31T09:37:10.624Z",
+      "checkedAt": "2027-01-01T09:56:38.413Z",
       "state": "broken"
     },
     {
@@ -407,9 +407,9 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://play.google.com/store/apps/details?id=com.blazingbanana.rallymesh",
-      "bytes": 1237138,
+      "bytes": 1236028,
       "title": "RallyMesh - Apps on Google Play",
-      "checkedAt": "2026-12-31T09:37:10.758Z",
+      "checkedAt": "2027-01-01T09:56:38.535Z",
       "state": "ok"
     },
     {
@@ -418,7 +418,7 @@
       "status": 404,
       "source": "github-api",
       "title": "krypdoh/tckr",
-      "checkedAt": "2026-12-31T09:37:10.758Z",
+      "checkedAt": "2027-01-01T09:56:38.535Z",
       "state": "broken"
     },
     {
@@ -427,7 +427,7 @@
       "status": 200,
       "source": "github-api",
       "title": "levz0r/markdown-printer",
-      "checkedAt": "2026-12-31T09:37:10.758Z",
+      "checkedAt": "2027-01-01T09:56:38.535Z",
       "state": "ok"
     },
     {
@@ -435,9 +435,9 @@
       "ok": true,
       "status": 200,
       "finalUrl": "https://chromewebstore.google.com/detail/decayblock/lpljcnalipecdlmafjahhdeghgdepdjg",
-      "bytes": 748058,
+      "bytes": 748050,
       "title": "DecayBlock - Chrome Web Store",
-      "checkedAt": "2026-12-31T09:37:11.061Z",
+      "checkedAt": "2027-01-01T09:56:38.676Z",
       "state": "ok"
     },
     {
@@ -446,7 +446,7 @@
       "status": 200,
       "source": "github-api",
       "title": "jimlawruk/aldi-prices",
-      "checkedAt": "2026-12-31T09:37:11.061Z",
+      "checkedAt": "2027-01-01T09:56:38.676Z",
       "state": "ok"
     },
     {
@@ -455,7 +455,7 @@
       "status": 200,
       "source": "github-api",
       "title": "0xClouds/pixel_pokemon",
-      "checkedAt": "2026-12-31T09:37:11.061Z",
+      "checkedAt": "2027-01-01T09:56:38.676Z",
       "state": "ok"
     },
     {
@@ -465,7 +465,7 @@
       "finalUrl": "https://vibeware.vercel.app/",
       "bytes": 21591,
       "title": "microgames",
-      "checkedAt": "2026-12-31T09:37:11.320Z",
+      "checkedAt": "2027-01-01T09:56:38.845Z",
       "state": "ok"
     }
   ]
