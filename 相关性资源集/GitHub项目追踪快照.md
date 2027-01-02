@@ -1,12 +1,12 @@
 # GitHub 项目追踪快照
 
 > 由 `scripts/update-github-metadata.mjs` 自动生成。  
-> 生成时间：2027-01-01T09:56:19.295Z
+> 生成时间：2027-01-02T09:20:55.404Z
 
 | 项目 | Stars | Forks | 语言 | License | 最近 Push |
 |:---|---:|---:|:---|:---|:---|
 | [Shpigford/society-fail](https://github.com/Shpigford/society-fail) | 48 | 7 | JavaScript | MIT | 2025-09-29 |
-| [maciej-trebacz/tower-of-time-game](https://github.com/maciej-trebacz/tower-of-time-game) | 383 | 29 | TypeScript | MIT | 2025-07-04 |
+| [maciej-trebacz/tower-of-time-game](https://github.com/maciej-trebacz/tower-of-time-game) | 384 | 29 | TypeScript | MIT | 2025-07-04 |
 | [cannoneyed/isometric-nyc](https://github.com/cannoneyed/isometric-nyc) | 149 | 22 | Python | MIT | 2026-02-06 |
 | [levz0r/ASCIIKeyboard](https://github.com/levz0r/ASCIIKeyboard) | 0 | 0 | Swift | MIT | 2026-11-22 |
 | [indragiek/Context](https://github.com/indragiek/Context) | 811 | 37 | Swift | MIT | 2026-02-11 |
